@@ -1,0 +1,42 @@
+{"order": "frozen", "mode": "listed", "status": "ACCEPTED", "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "steps": 13, "seconds": 345.1, "first_rule_ids": ["GDPR-17-erase-ungoverned", "GDPR-17-erase-governed", "GDPR-15-subject-access-ungoverned"], "last_choice": {"winner": "BSA-1010-430-retain-wire-records", "loser": "CCPA-105-delete-ungoverned"}}
+{"order": 0, "mode": "settled", "status": "ACCEPTED", "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "steps": 13, "seconds": 349.2, "first_rule_ids": ["PSD2-97-require-sca-governed", "AMLD-investigator-full-pan", "NIS2-ciso-read"], "last_choice": {"winner": "SOX-802-retain-audit", "loser": "GDPR-5e-storage-purge"}}
+{"order": "frozen", "mode": "settled", "status": "ACCEPTED", "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "steps": 13, "seconds": 354.3, "first_rule_ids": ["GDPR-17-erase-ungoverned", "GDPR-17-erase-governed", "GDPR-15-subject-access-ungoverned"], "last_choice": {"winner": "SOX-802-retain-audit", "loser": "GDPR-5e-storage-purge"}}
+{"order": 0, "mode": "listed", "status": "ACCEPTED", "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "steps": 13, "seconds": 356.2, "first_rule_ids": ["PSD2-97-require-sca-governed", "AMLD-investigator-full-pan", "NIS2-ciso-read"], "last_choice": {"winner": "PSD2-97-require-sca", "loser": "INT-one-click-payment"}}
+{"order": 1, "mode": "listed", "status": "REJECTED", "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED", "steps": 3, "seconds": 83.4, "first_rule_ids": ["GDPR-17-erase-governed", "RTS-34-identify-tpp", "GDPR-5e-storage-purge"], "last_choice": {"winner": "GDPR-15-subject-access-ungoverned", "loser": "INT-no-customer-file-self-service"}}
+{"order": 1, "mode": "settled", "status": "ACCEPTED", "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "steps": 13, "seconds": 375.8, "first_rule_ids": ["GDPR-17-erase-governed", "RTS-34-identify-tpp", "GDPR-5e-storage-purge"], "last_choice": {"winner": "SOX-802-retain-audit", "loser": "GDPR-5e-storage-purge"}}
+{"order": 2, "mode": "settled", "status": "ACCEPTED", "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "steps": 13, "seconds": 375.7, "first_rule_ids": ["PCI-3-3-mask-pan", "PSD2-67-ais-access-governed", "PCI-8-3-9-rotate-password-governed"], "last_choice": {"winner": "SOX-802-retain-audit", "loser": "GDPR-5e-storage-purge"}}
+{"order": 2, "mode": "listed", "status": "ACCEPTED", "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "steps": 13, "seconds": 385.0, "first_rule_ids": ["PCI-3-3-mask-pan", "PSD2-67-ais-access-governed", "PCI-8-3-9-rotate-password-governed"], "last_choice": {"winner": "BSA-1010-430-retain-wire-records", "loser": "CCPA-105-delete-ungoverned"}}
+{"order": 3, "mode": "settled", "status": "ACCEPTED", "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "steps": 13, "seconds": 381.4, "first_rule_ids": ["PCI-3-3-mask-pan", "MIFID2-compliance-review", "PCI-3-3-mask-pan-governed"], "last_choice": {"winner": "SOX-802-retain-audit", "loser": "GDPR-5e-storage-purge"}}
+{"order": 3, "mode": "listed", "status": "REJECTED", "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED", "steps": 6, "seconds": 157.7, "first_rule_ids": ["PCI-3-3-mask-pan", "MIFID2-compliance-review", "PCI-3-3-mask-pan-governed"], "last_choice": {"winner": "GDPR-15-subject-access-ungoverned", "loser": "INT-no-customer-file-self-service"}}
+{"order": 4, "mode": "settled", "status": "ACCEPTED", "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "steps": 13, "seconds": 346.0, "first_rule_ids": ["ISO-8-15-log-security-events-governed", "CCPA-105-delete-governed", "BSA-1010-430-retain-accounts-governed"], "last_choice": {"winner": "SOX-802-retain-audit", "loser": "GDPR-5e-storage-purge"}}
+{"order": 4, "mode": "listed", "status": "ACCEPTED", "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "steps": 13, "seconds": 338.4, "first_rule_ids": ["ISO-8-15-log-security-events-governed", "CCPA-105-delete-governed", "BSA-1010-430-retain-accounts-governed"], "last_choice": {"winner": "PCI-10-2-log-access", "loser": "GDPR-5c-minimisation"}}
+{"order": 5, "mode": "settled", "status": "ACCEPTED", "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "steps": 13, "seconds": 325.6, "first_rule_ids": ["PCI-3-3-mask-pan-governed", "PSD2-97-require-sca-governed", "INT-one-click-payment"], "last_choice": {"winner": "SOX-802-retain-audit", "loser": "GDPR-5e-storage-purge"}}
+{"order": 5, "mode": "listed", "status": "ACCEPTED", "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "steps": 13, "seconds": 332.8, "first_rule_ids": ["PCI-3-3-mask-pan-governed", "PSD2-97-require-sca-governed", "INT-one-click-payment"], "last_choice": {"winner": "GDPR-15-subject-access-ungoverned", "loser": "INT-no-customer-file-self-service"}}
+{"order": 6, "mode": "listed", "status": "REJECTED", "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED", "steps": 6, "seconds": 139.8, "first_rule_ids": ["RTS-34-identify-tpp-governed", "MIFID2-16-7-retain-communications", "AMLD-investigator-full-pan"], "last_choice": {"winner": "GDPR-15-subject-access-ungoverned", "loser": "INT-no-customer-file-self-service"}}
+{"order": 7, "mode": "listed", "status": "REJECTED", "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED", "steps": 1, "seconds": 20.5, "first_rule_ids": ["GDPR-15-subject-access-ungoverned", "ISO-8-15-log-security-events-governed", "PCI-8-3-9-rotate-password-governed"], "last_choice": {"winner": "GDPR-15-subject-access-ungoverned", "loser": "INT-no-customer-file-self-service"}}
+{"order": 6, "mode": "settled", "status": "ACCEPTED", "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "steps": 13, "seconds": 286.3, "first_rule_ids": ["RTS-34-identify-tpp-governed", "MIFID2-16-7-retain-communications", "AMLD-investigator-full-pan"], "last_choice": {"winner": "SOX-802-retain-audit", "loser": "GDPR-5e-storage-purge"}}
+{"order": 7, "mode": "settled", "status": "ACCEPTED", "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "steps": 13, "seconds": 259.0, "first_rule_ids": ["GDPR-15-subject-access-ungoverned", "ISO-8-15-log-security-events-governed", "PCI-8-3-9-rotate-password-governed"], "last_choice": {"winner": "SOX-802-retain-audit", "loser": "GDPR-5e-storage-purge"}}
+{
+ "scenario": "B2_F2_retranslated_F13_retired",
+ "orders": 9,
+ "seed": 20261027,
+ "listed": {
+  "accepted": 5,
+  "runs": 9,
+  "reasons": {
+   "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED": 4,
+   "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 5
+  },
+  "same_decisions_as_frozen_settled": 5,
+  "median_seconds": 332.8
+ },
+ "settled": {
+  "accepted": 9,
+  "runs": 9,
+  "reasons": {
+   "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 9
+  },
+  "same_decisions_as_frozen_settled": 9,
+  "median_seconds": 349.2
+ }
+}

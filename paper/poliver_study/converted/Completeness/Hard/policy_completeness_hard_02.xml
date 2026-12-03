@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Policy xmlns="urn:oasis:names:tc:xacml:3.0:core:schema:wd-17" PolicyId="urn:domain:university-smart-building:policy:completeness:hard:02" Version="1.0" RuleCombiningAlgId="urn:oasis:names:tc:xacml:1.0:rule-combining-algorithm:first-applicable">
+
+  <Description>Controls lab entry based on real-time occupancy relative to capacity and emergency state</Description>
+
+  <Target>
+    <AnyOf>
+      <AllOf>
+        <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+          <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">classroom</AttributeValue>
+          <AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:type" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+        </Match>
+        <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+          <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">enter_room</AttributeValue>
+          <AttributeDesignator AttributeId="urn:oasis:names:tc:xacml:1.0:action:action-id" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:action" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+        </Match>
+      </AllOf>
+    </AnyOf>
+  </Target>
+
+  <Rule RuleId="deny-emergency" Effect="Deny">
+    <Condition>
+      <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:boolean-equal">
+        <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#boolean">true</AttributeValue>
+        <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:boolean-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:environment:emergency-state" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:environment" DataType="http://www.w3.org/2001/XMLSchema#boolean" MustBePresent="true" />
+      </Apply></Apply>
+    </Condition>
+  </Rule>
+
+  <Rule RuleId="permit-admin-slight-overflow" Effect="Permit">
+
+    <Target>
+      <AnyOf>
+        <AllOf>
+          <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+            <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">administrator</AttributeValue>
+            <AttributeDesignator AttributeId="urn:domain:university-smart-building:subject:subject-type" Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+          </Match>
+        </AllOf>
+      </AnyOf>
+    </Target>
+
+    <Condition>
+      <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:and">
+
+        <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:boolean-equal">
+          <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#boolean">false</AttributeValue>
+          <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:boolean-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:environment:emergency-state" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:environment" DataType="http://www.w3.org/2001/XMLSchema#boolean" MustBePresent="true" />
+        </Apply></Apply>
+
+        <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-less-than-or-equal">
+          <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:occupancy" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#integer" MustBePresent="true" />
+          </Apply><Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-add">
+            <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:capacity" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#integer" MustBePresent="true" />
+            </Apply><AttributeValue DataType="http://www.w3.org/2001/XMLSchema#integer">2</AttributeValue>
+          </Apply>
+        </Apply>
+
+      </Apply>
+    </Condition>
+  </Rule>
+
+  <Rule RuleId="deny-over-capacity" Effect="Deny">
+    <Condition>
+      <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:and">
+        <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:boolean-equal">
+          <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#boolean">false</AttributeValue>
+          <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:boolean-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:environment:emergency-state" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:environment" DataType="http://www.w3.org/2001/XMLSchema#boolean" MustBePresent="true" />
+        </Apply></Apply>
+
+        <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-greater-than">
+          <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:occupancy" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#integer" MustBePresent="true" />
+          </Apply><Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:capacity" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#integer" MustBePresent="true" />
+        </Apply></Apply>
+      </Apply>
+    </Condition>
+  </Rule> 
+
+  <Rule RuleId="permit-under-capacity" Effect="Permit">
+
+    <Target>
+      <AnyOf>
+        <AllOf>
+          <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+            <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">regular_user</AttributeValue>
+            <AttributeDesignator AttributeId="urn:domain:university-smart-building:subject:subject-type" Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+          </Match>
+        </AllOf>
+        <AllOf>
+          <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+            <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">administrator</AttributeValue>
+            <AttributeDesignator AttributeId="urn:domain:university-smart-building:subject:subject-type" Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+          </Match>
+        </AllOf>
+      </AnyOf>
+    </Target>
+
+    <Condition>
+      <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:and">
+
+        <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:boolean-equal">
+          <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#boolean">false</AttributeValue>
+          <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:boolean-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:environment:emergency-state" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:environment" DataType="http://www.w3.org/2001/XMLSchema#boolean" MustBePresent="true" />
+        </Apply></Apply>
+
+        <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-less-than">
+          <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:occupancy" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#integer" MustBePresent="true" />
+          </Apply><Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:capacity" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#integer" MustBePresent="true" />
+        </Apply></Apply>
+
+      </Apply>
+    </Condition>
+  </Rule>
+
+</Policy>

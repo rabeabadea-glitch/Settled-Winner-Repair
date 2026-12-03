@@ -1,0 +1,84 @@
+{
+ "Conflicts/Easy": {
+  "accepted_policies": [
+   "P01",
+   "P02",
+   "P03",
+   "P04"
+  ],
+  "orders": 24,
+  "documented_requests_used_as_requirements": 7,
+  "requirement_notes": [
+   "subject.role=(absent) read as OTHER",
+   "subject.role=building_administrator read as OTHER",
+   "subject.type=(absent) read as OTHER",
+   "subject.type=administrator read as OTHER",
+   "subject.type=regular_user read as OTHER"
+  ],
+  "settled_outcomes": {
+   "REJECTED / REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED": 20,
+   "REJECTED / FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED": 4
+  }
+ },
+ "Conflicts/Medium": {
+  "accepted_policies": [
+   "P01",
+   "P02",
+   "P03",
+   "P04"
+  ],
+  "orders": 24,
+  "documented_requests_used_as_requirements": 7,
+  "requirement_notes": [
+   "subject.affiliation-group=(absent) read as OTHER",
+   "subject.affiliation-group=computer_science_department read as OTHER",
+   "subject.affiliation-group=research_lab_ai read as OTHER"
+  ],
+  "settled_outcomes": {
+   "REJECTED / REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED": 10,
+   "REJECTED / FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED": 14
+  }
+ },
+ "Conflicts/Hard": {
+  "accepted_policies": [
+   "P02",
+   "P04"
+  ],
+  "orders": 2,
+  "documented_requests_used_as_requirements": 2,
+  "requirement_notes": [
+   "subject.type=administrator read as OTHER",
+   "subject.type=regular_user read as OTHER",
+   "unmapped capacity",
+   "unmapped occupancy"
+  ],
+  "settled_outcomes": {
+   "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 2
+  }
+ },
+ "Combined (completeness - conflicts)": {
+  "accepted_policies": [
+   "P01",
+   "P02"
+  ],
+  "orders": 2,
+  "documented_requests_used_as_requirements": 1,
+  "requirement_notes": [
+   "subject.type=regular_user read as OTHER"
+  ],
+  "settled_outcomes": {
+   "REJECTED / BOTH_RESTRICTION_AND_ACCESS_CONTRACTS_REQUIRED": 2
+  }
+ },
+ "TOTAL": {
+  "orders": 52,
+  "settled_accepted": 2,
+  "listed_accepted": 2,
+  "settled_order_independent": 52,
+  "listed_order_independent": 52,
+  "settled_accepted_with_0_conflicts_left": 2,
+  "settled_equals_precedence_when_both_committed": 2,
+  "settled_differs_from_precedence": 0,
+  "orders_with_retired_rules": 0
+ }
+}

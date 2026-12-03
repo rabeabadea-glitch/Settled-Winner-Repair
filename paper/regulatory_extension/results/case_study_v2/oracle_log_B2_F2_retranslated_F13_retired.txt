@@ -1,0 +1,10 @@
+B2_F2_retranslated_F13_retired no_edit {'status': 'BASELINE_UNCHANGED', 'reason': None, 'committed': False, 'steps': 0, 'seconds': 0.0}
+B2_F2_retranslated_F13_retired configured_precedence {'status': 'APPLIED', 'reason': 'AUTHORIZED_ORDER_COMPILED', 'committed': True, 'steps': 0, 'seconds': 14.1}
+B2_F2_retranslated_F13_retired unchecked_subtraction {'status': 'OUTPUT', 'reason': 'NO_CROSS_SOURCE_OVERLAPS_LEFT', 'committed': False, 'steps': 13, 'seconds': 287.48}
+B2_F2_retranslated_F13_retired checked_listed {'status': 'ACCEPTED', 'reason': 'BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED', 'committed': True, 'steps': 13, 'seconds': 379.7}
+B2_F2_retranslated_F13_retired checked_settled {'status': 'ACCEPTED', 'reason': 'BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED', 'committed': True, 'steps': 13, 'seconds': 351.61}
+B2_F2_retranslated_F13_retired no_edit BASELINE_UNCHANGED 12772080 12667104 [] {'requests': 2013, 'returncode': 0, 'rego_roundtrip_mismatches': 0, 'mismatches': 0} {'export': 'REJECTED', 'reason': 'Unsupported: Standard XACML export rejects possible/unresolved CPM Conflict: SAT'}
+B2_F2_retranslated_F13_retired configured_precedence APPLIED 0 0 ['INT-no-customer-file-self-service'] {'requests': 2013, 'returncode': 0, 'rego_roundtrip_mismatches': 0, 'mismatches': 0} {'requests': 2013, 'xacml_roundtrip_mismatches': 0, 'mismatches': 0}
+B2_F2_retranslated_F13_retired unchecked_subtraction OUTPUT 0 0 [] {'requests': 2013, 'returncode': 0, 'rego_roundtrip_mismatches': 0, 'mismatches': 0} {'requests': 2013, 'xacml_roundtrip_mismatches': 0, 'mismatches': 0}
+B2_F2_retranslated_F13_retired checked_listed ACCEPTED 0 0 [] {'requests': 2013, 'returncode': 0, 'rego_roundtrip_mismatches': 0, 'mismatches': 0} {'requests': 2013, 'xacml_roundtrip_mismatches': 0, 'mismatches': 0}
+B2_F2_retranslated_F13_retired checked_settled ACCEPTED 0 0 [] {'requests': 2013, 'returncode': 0, 'rego_roundtrip_mismatches': 0, 'mismatches': 0} {'requests': 2013, 'xacml_roundtrip_mismatches': 0, 'mismatches': 0}

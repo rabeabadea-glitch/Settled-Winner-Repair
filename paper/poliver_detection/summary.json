@@ -1,0 +1,13 @@
+{
+  "directed": {
+    "SAT": 20,
+    "UNSAT": 8
+  },
+  "policy_pairs": {
+    "SAT -> SAT": 12,
+    "UNSAT -> SAT": 2
+  },
+  "jar_sha256": "f0bba4089f6bf09838a3978b19aac40c8129f218a3c0e9e2462a14e9258f99e7",
+  "java": "openjdk version \"21.0.12.1\" 2026-08-18 LTS",
+  "errors": {}
+}

@@ -1,0 +1,680 @@
+[
+ {
+  "file": "Combined (completeness - conflicts)/policy_combined_hard_03.xml",
+  "function": "string-equal",
+  "attribute": "affiliation-group",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Combined (completeness - conflicts)/policy_combined_hard_03.xml",
+  "function": "string-equal",
+  "attribute": "affiliation-group",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Combined (completeness - conflicts)/policy_combined_hard_03.xml",
+  "function": "string-equal",
+  "attribute": "time-calendar",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Combined (completeness - conflicts)/policy_combined_hard_03.xml",
+  "function": "integer-greater-than",
+  "attribute": "occupancy",
+  "wrapped_with": "integer-one-and-only"
+ },
+ {
+  "file": "Combined (completeness - conflicts)/policy_combined_hard_03.xml",
+  "function": "integer-divide",
+  "attribute": "capacity",
+  "wrapped_with": "integer-one-and-only"
+ },
+ {
+  "file": "Combined (completeness - conflicts)/policy_combined_hard_03.xml",
+  "function": "integer-less-than-or-equal",
+  "attribute": "occupancy",
+  "wrapped_with": "integer-one-and-only"
+ },
+ {
+  "file": "Combined (completeness - conflicts)/policy_combined_hard_03.xml",
+  "function": "integer-divide",
+  "attribute": "capacity",
+  "wrapped_with": "integer-one-and-only"
+ },
+ {
+  "file": "Combined (completeness - conflicts)/policy_combined_medium_02.xml",
+  "function": "string-equal",
+  "attribute": "sensitivity-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Combined (completeness - conflicts)/policy_combined_medium_02.xml",
+  "function": "string-equal",
+  "attribute": "sensitivity-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Combined (completeness - conflicts)/policy_combined_medium_02.xml",
+  "function": "string-equal",
+  "attribute": "time-calendar",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "dateTime-greater-than-or-equal",
+  "attribute": "current-dateTime",
+  "wrapped_with": "dateTime-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "dateTime-less-than-or-equal",
+  "attribute": "current-dateTime",
+  "wrapped_with": "dateTime-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "dateTime-greater-than-or-equal",
+  "attribute": "current-dateTime",
+  "wrapped_with": "dateTime-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "dateTime-less-than-or-equal",
+  "attribute": "current-dateTime",
+  "wrapped_with": "dateTime-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "string-equal",
+  "attribute": "subject-type",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "dateTime-greater-than-or-equal",
+  "attribute": "current-dateTime",
+  "wrapped_with": "dateTime-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "dateTime-less-than-or-equal",
+  "attribute": "current-dateTime",
+  "wrapped_with": "dateTime-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "string-equal",
+  "attribute": "subject-type",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "dateTime-greater-than-or-equal",
+  "attribute": "current-dateTime",
+  "wrapped_with": "dateTime-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "dateTime-less-than-or-equal",
+  "attribute": "current-dateTime",
+  "wrapped_with": "dateTime-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "dateTime-greater-than-or-equal",
+  "attribute": "current-dateTime",
+  "wrapped_with": "dateTime-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "dateTime-less-than-or-equal",
+  "attribute": "current-dateTime",
+  "wrapped_with": "dateTime-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "string-equal",
+  "attribute": "subject-type",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "dateTime-greater-than-or-equal",
+  "attribute": "current-dateTime",
+  "wrapped_with": "dateTime-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "dateTime-less-than-or-equal",
+  "attribute": "current-dateTime",
+  "wrapped_with": "dateTime-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_01.xml",
+  "function": "string-equal",
+  "attribute": "subject-type",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_02.xml",
+  "function": "boolean-equal",
+  "attribute": "emergency-state",
+  "wrapped_with": "boolean-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_02.xml",
+  "function": "boolean-equal",
+  "attribute": "emergency-state",
+  "wrapped_with": "boolean-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_02.xml",
+  "function": "integer-less-than-or-equal",
+  "attribute": "occupancy",
+  "wrapped_with": "integer-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_02.xml",
+  "function": "integer-add",
+  "attribute": "capacity",
+  "wrapped_with": "integer-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_02.xml",
+  "function": "boolean-equal",
+  "attribute": "emergency-state",
+  "wrapped_with": "boolean-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_02.xml",
+  "function": "integer-greater-than",
+  "attribute": "occupancy",
+  "wrapped_with": "integer-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_02.xml",
+  "function": "integer-greater-than",
+  "attribute": "capacity",
+  "wrapped_with": "integer-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_02.xml",
+  "function": "boolean-equal",
+  "attribute": "emergency-state",
+  "wrapped_with": "boolean-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_02.xml",
+  "function": "integer-less-than",
+  "attribute": "occupancy",
+  "wrapped_with": "integer-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_02.xml",
+  "function": "integer-less-than",
+  "attribute": "capacity",
+  "wrapped_with": "integer-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "string-equal",
+  "attribute": "state",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "date-greater-than-or-equal",
+  "attribute": "current-date",
+  "wrapped_with": "date-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "date-greater-than-or-equal",
+  "attribute": "availability-start-date",
+  "wrapped_with": "date-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "date-less-than-or-equal",
+  "attribute": "current-date",
+  "wrapped_with": "date-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "date-less-than-or-equal",
+  "attribute": "availability-end-date",
+  "wrapped_with": "date-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "date-less-than",
+  "attribute": "current-date",
+  "wrapped_with": "date-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "date-less-than",
+  "attribute": "availability-start-date",
+  "wrapped_with": "date-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "string-equal",
+  "attribute": "state",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "date-less-than-or-equal",
+  "attribute": "current-date",
+  "wrapped_with": "date-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "date-greater-than",
+  "attribute": "current-date",
+  "wrapped_with": "date-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "string-equal",
+  "attribute": "state",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "date-greater-than-or-equal",
+  "attribute": "current-date",
+  "wrapped_with": "date-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "date-greater-than-or-equal",
+  "attribute": "availability-start-date",
+  "wrapped_with": "date-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "date-less-than-or-equal",
+  "attribute": "current-date",
+  "wrapped_with": "date-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "date-less-than-or-equal",
+  "attribute": "availability-end-date",
+  "wrapped_with": "date-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_03.xml",
+  "function": "string-equal",
+  "attribute": "time-calendar",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "device-trust-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "security-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "security-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "security-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "security-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "device-trust-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "device-trust-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "security-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "integer-greater-than",
+  "attribute": "occupancy",
+  "wrapped_with": "integer-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "security-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "security-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "integer-equal",
+  "attribute": "occupancy",
+  "wrapped_with": "integer-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "security-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Hard/policy_completeness_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Medium/policy_completeness_medium_01.xml",
+  "function": "string-equal",
+  "attribute": "authorized-zones",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Medium/policy_completeness_medium_01.xml",
+  "function": "string-equal",
+  "attribute": "authorized-zones",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Medium/policy_completeness_medium_02.xml",
+  "function": "string-equal",
+  "attribute": "affiliation-group",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Medium/policy_completeness_medium_02.xml",
+  "function": "string-equal",
+  "attribute": "affiliation-group",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Medium/policy_completeness_medium_02.xml",
+  "function": "string-equal",
+  "attribute": "sensitivity-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Medium/policy_completeness_medium_02.xml",
+  "function": "string-equal",
+  "attribute": "sensitivity-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Medium/policy_completeness_medium_02.xml",
+  "function": "time-in-range",
+  "attribute": "current-time",
+  "wrapped_with": "time-one-and-only"
+ },
+ {
+  "file": "Completeness/Medium/policy_completeness_medium_02.xml",
+  "function": "string-equal",
+  "attribute": "affiliation-group",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Medium/policy_completeness_medium_02.xml",
+  "function": "string-equal",
+  "attribute": "affiliation-group",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Medium/policy_completeness_medium_02.xml",
+  "function": "string-equal",
+  "attribute": "sensitivity-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Completeness/Medium/policy_completeness_medium_02.xml",
+  "function": "time-in-range",
+  "attribute": "current-time",
+  "wrapped_with": "time-one-and-only"
+ },
+ {
+  "file": "Completeness/Medium/policy_completeness_medium_04.xml",
+  "function": "time-in-range",
+  "attribute": "current-time",
+  "wrapped_with": "time-one-and-only"
+ },
+ {
+  "file": "Completeness/Medium/policy_completeness_medium_04.xml",
+  "function": "time-in-range",
+  "attribute": "current-time",
+  "wrapped_with": "time-one-and-only"
+ },
+ {
+  "file": "Conflicts/Easy/policy_conflict_easy_01.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Easy/policy_conflict_easy_02.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Easy/policy_conflict_easy_02.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Easy/policy_conflict_easy_03.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Easy/policy_conflict_easy_04.xml",
+  "function": "string-equal",
+  "attribute": "subject-type",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Hard/policy_conflict_hard_01.xml",
+  "function": "integer-greater-than-or-equal",
+  "attribute": "occupancy",
+  "wrapped_with": "integer-one-and-only"
+ },
+ {
+  "file": "Conflicts/Hard/policy_conflict_hard_01.xml",
+  "function": "integer-greater-than-or-equal",
+  "attribute": "capacity",
+  "wrapped_with": "integer-one-and-only"
+ },
+ {
+  "file": "Conflicts/Hard/policy_conflict_hard_01.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Hard/policy_conflict_hard_01.xml",
+  "function": "string-equal",
+  "attribute": "device-trust-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Hard/policy_conflict_hard_01.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Hard/policy_conflict_hard_02.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Hard/policy_conflict_hard_02.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Hard/policy_conflict_hard_02.xml",
+  "function": "string-equal",
+  "attribute": "device-trust-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Hard/policy_conflict_hard_02.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Hard/policy_conflict_hard_02.xml",
+  "function": "string-equal",
+  "attribute": "device-trust-level",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Hard/policy_conflict_hard_03.xml",
+  "function": "time-in-range",
+  "attribute": "current-time",
+  "wrapped_with": "time-one-and-only"
+ },
+ {
+  "file": "Conflicts/Hard/policy_conflict_hard_03.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Hard/policy_conflict_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "subject-type",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Hard/policy_conflict_hard_04.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Medium/policy_conflict_medium_01.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Medium/policy_conflict_medium_02.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Medium/policy_conflict_medium_02.xml",
+  "function": "string-equal",
+  "attribute": "affiliation-group",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Medium/policy_conflict_medium_02.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Medium/policy_conflict_medium_03.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Medium/policy_conflict_medium_04.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Medium/policy_conflict_medium_04.xml",
+  "function": "string-equal",
+  "attribute": "affiliation-group",
+  "wrapped_with": "string-one-and-only"
+ },
+ {
+  "file": "Conflicts/Medium/policy_conflict_medium_04.xml",
+  "function": "string-equal",
+  "attribute": "role",
+  "wrapped_with": "string-one-and-only"
+ }
+]

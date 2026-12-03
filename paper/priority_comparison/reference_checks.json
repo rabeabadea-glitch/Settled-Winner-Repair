@@ -1,0 +1,278 @@
+{
+  "10.1109/TDSC.2013.18": {
+    "url": "https://api.crossref.org/works/10.1109%2FTDSC.2013.18",
+    "status": 200,
+    "resolved": "https://api.crossref.org/works/10.1109%2FTDSC.2013.18",
+    "title": [
+      "Discovery and Resolution of Anomalies in Web Access Control Policies"
+    ],
+    "pages": "341-354",
+    "volume": "10",
+    "authors": [
+      "Hu",
+      "Ahn",
+      "Kulkarni"
+    ],
+    "year": {
+      "date-parts": [
+        [
+          2013,
+          11
+        ]
+      ]
+    }
+  },
+  "10.1016/j.cose.2017.01.009": {
+    "url": "https://doi.org/10.1016/j.cose.2017.01.009",
+    "status": 200,
+    "title": "Formal analysis of XACML policies using SMT",
+    "authors": [
+      "Turkmen",
+      "den Hartog",
+      "Ranise",
+      "Zannone"
+    ],
+    "pages": "185-203",
+    "volume": "66",
+    "year": {
+      "date-parts": [
+        [
+          2017,
+          5
+        ]
+      ]
+    }
+  },
+  "10.1145/1062455.1062502": {
+    "url": "https://doi.org/10.1145/1062455.1062502",
+    "status": 200,
+    "title": "Verification and change-impact analysis of access-control policies",
+    "authors": [
+      "Fisler",
+      "Krishnamurthi",
+      "Meyerovich",
+      "Tschantz"
+    ],
+    "pages": "196",
+    "volume": null,
+    "year": {
+      "date-parts": [
+        [
+          2005
+        ]
+      ]
+    }
+  },
+  "10.1145/3649835": {
+    "url": "https://doi.org/10.1145/3649835",
+    "status": 200,
+    "title": "Cedar: A New Language for Expressive, Fast, Safe, and Analyzable Authorization",
+    "authors": [
+      "Cutler",
+      "Disselkoen",
+      "Eline",
+      "He",
+      "Headley",
+      "Hicks",
+      "Hietala",
+      "Ioannidis",
+      "Kastner",
+      "Mamat",
+      "McAdams",
+      "McCutchen",
+      "Rungta",
+      "Torlak",
+      "Wells"
+    ],
+    "pages": "670-697",
+    "volume": "8",
+    "year": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          29
+        ]
+      ]
+    }
+  },
+  "10.1007/978-3-540-78800-3_24": {
+    "url": "https://doi.org/10.1007/978-3-540-78800-3_24",
+    "status": 200,
+    "title": "Z3: An Efficient SMT Solver",
+    "authors": [
+      "de Moura",
+      "Bj\u00f8rner"
+    ],
+    "pages": "337-340",
+    "volume": null,
+    "year": {
+      "date-parts": [
+        [
+          2008
+        ]
+      ]
+    }
+  },
+  "10.1016/j.comnet.2006.06.015": {
+    "url": "https://api.crossref.org/works/10.1016%2Fj.comnet.2006.06.015",
+    "status": 200,
+    "resolved": "https://api.crossref.org/works/10.1016%2Fj.comnet.2006.06.015",
+    "title": [
+      "Structured firewall design"
+    ],
+    "pages": "1106-1120",
+    "volume": "51",
+    "authors": [
+      "Gouda",
+      "Liu"
+    ],
+    "year": {
+      "date-parts": [
+        [
+          2007,
+          3
+        ]
+      ]
+    }
+  },
+  "10.1145/368996.369025": {
+    "url": "https://api.crossref.org/works/10.1145%2F368996.369025",
+    "status": 200,
+    "resolved": "https://api.crossref.org/works/10.1145%2F368996.369025",
+    "title": [
+      "Topological sorting of large networks"
+    ],
+    "pages": "558-562",
+    "volume": "5",
+    "authors": [
+      "Kahn"
+    ],
+    "year": {
+      "date-parts": [
+        [
+          1962,
+          11
+        ]
+      ]
+    }
+  },
+  "10.1109/TNET.2013.2253121": {
+    "url": "https://doi.org/10.1109/TNET.2013.2253121",
+    "status": 200,
+    "title": "Automatic Test Packet Generation",
+    "authors": [
+      "Zeng",
+      "Kazemian",
+      "Varghese",
+      "McKeown"
+    ],
+    "pages": "554-566",
+    "volume": "22",
+    "year": {
+      "date-parts": [
+        [
+          2014,
+          4
+        ]
+      ]
+    }
+  },
+  "10.1109/INFCOM.2004.1354680": {
+    "url": "https://api.crossref.org/works/10.1109%2FINFCOM.2004.1354680",
+    "status": 200,
+    "resolved": "https://api.crossref.org/works/10.1109%2FINFCOM.2004.1354680",
+    "title": [
+      "Discovery of policy anomalies in distributed firewalls"
+    ],
+    "pages": "2605-2616",
+    "volume": "4",
+    "authors": [
+      "Al-Shaer",
+      "Hamed"
+    ],
+    "year": null
+  },
+  "PrivacyLFP": {
+    "url": "https://api.datacite.org/dois/10.1184/R1/6467960.v1",
+    "status": 200,
+    "resolved": "https://api.datacite.org/dois/10.1184/R1/6467960.v1",
+    "title": [
+      {
+        "title": "Logical Specification of the GLBA and HIPAA Privacy Laws (CMU-CyLab-10-007)"
+      }
+    ]
+  },
+  "Cuppens": {
+    "url": "https://arxiv.org/abs/1912.07283",
+    "status": 200,
+    "resolved": "https://arxiv.org/abs/1912.07283"
+  },
+  "OASIS": {
+    "url": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html",
+    "status": 200,
+    "resolved": "https://docs.oasis-open.org/xacml/3.0/xacml-3.0-core-spec-os-en.html"
+  },
+  "Rosati": {
+    "url": "https://ucalgary.scholaris.ca/bitstreams/409926a9-6de2-4bb7-b28d-409f1d520c21/download",
+    "status": 200,
+    "resolved": "https://ucalgary.scholaris.ca/server/api/core/bitstreams/409926a9-6de2-4bb7-b28d-409f1d520c21/content",
+    "magic": "b'%PDF-1.5'"
+  },
+  "OPA": {
+    "url": "https://api.github.com/repos/open-policy-agent/opa/releases/tags/v1.21.2",
+    "status": 200,
+    "resolved": "https://api.github.com/repos/open-policy-agent/opa/releases/tags/v1.21.2",
+    "version": "v1.21.2"
+  },
+  "PoliVer": {
+    "url": "https://anonymous.4open.science/r/XACML-Project-CE8B/",
+    "status": 200,
+    "resolved": "https://anonymous.4open.science/r/XACML-Project-CE8B/"
+  },
+  "XACML-SMT": {
+    "url": "https://www.cs.rug.nl/~turkmen/XACML-SMT.php",
+    "status": 200,
+    "resolved": "https://www.cs.rug.nl/~turkmen/XACML-SMT.php"
+  },
+  "10.1109/PST.2016.7907003": {
+    "url": "https://doi.org/10.1109/PST.2016.7907003",
+    "status": 200,
+    "title": "Towards automatic repair of access control policies",
+    "authors": [
+      "Xu",
+      "Peng"
+    ],
+    "pages": "485-492",
+    "volume": null,
+    "year": {
+      "date-parts": [
+        [
+          2016,
+          12
+        ]
+      ]
+    }
+  },
+  "10.1109/SANER67736.2026.00042": {
+    "url": "https://doi.org/10.1109/SANER67736.2026.00042",
+    "status": 200,
+    "title": "CloudFix: Automated Policy Repair for Cloud Access Control Policies Using Large Language Models",
+    "authors": [
+      "Hall",
+      "Ungaro",
+      "Eiers"
+    ],
+    "pages": "322-332",
+    "volume": null,
+    "year": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          17
+        ]
+      ]
+    }
+  }
+}

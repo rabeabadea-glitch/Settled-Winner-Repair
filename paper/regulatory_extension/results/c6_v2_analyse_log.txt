@@ -1,0 +1,22 @@
+{
+ "pairs": 654,
+ "by_thesis_prior_and_witness_kind": {
+  "SAT | SAT | single-valued request": 15,
+  "UNSAT | SAT | multi-valued request": 639
+ },
+ "single_valued_prior_witnesses_replaying_in_thesis_model": 12,
+ "single_valued_prior_witnesses": 15,
+ "attributes_made_multi_valued": {
+  "record-type": 564,
+  "action-id": 537,
+  "under-legal-hold": 9,
+  "role": 85,
+  "str-flag": 2,
+  "legitimate-need": 1,
+  "sole-factor": 1,
+  "legal-basis": 4,
+  "sca-exemption": 1,
+  "qualified-certificate-valid": 2,
+  "documented-purpose": 1
+ }
+}

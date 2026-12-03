@@ -1,0 +1,139 @@
+0 literal HIPAA-164-502a1i-to-individual__vs__GLBA-6802a-notice-core SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 24.1
+25 literal HIPAA-164-502d1-deidentify__vs__GLBA-6802ae-notice-governed SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 49.1
+50 literal HIPAA-164-502j2-crime-victim-workforce__vs__GLBA-6802b1-opt-out-core SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 105.2
+75 literal HIPAA-164-506c3-payment__vs__GLBA-6802be-opt-out-governed SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 143.7
+100 literal HIPAA-164-510b1i-involved-person__vs__GLBA-6802be-opt-out-governed-strict-e5 SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 192.3
+125 literal HIPAA-164-512b1i-public-health__vs__GLBA-6802d-account-number SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 217.7
+150 literal HIPAA-164-512c-abuse-report__vs__GLBA-6802a-notice-core SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 256.3
+175 literal HIPAA-164-512e1vi-subpoena-own-notice__vs__GLBA-6802ae-notice-governed SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 280.9
+200 literal HIPAA-164-512f3i-victim-agrees__vs__GLBA-6802b1-opt-out-core SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 325.7
+225 literal HIPAA-164-512f6-emergency-crime-alert__vs__GLBA-6802be-opt-out-governed SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 361.8
+250 literal HIPAA-164-512i1-research__vs__GLBA-6802be-opt-out-governed-strict-e5 SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 388.3
+275 literal HIPAA-164-512k1i-armed-forces__vs__GLBA-6802d-account-number SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 429.2
+300 literal HIPAA-164-512k3-protective-services__vs__GLBA-6802a-notice-core SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 462.4
+325 literal HIPAA-164-512k6ii-benefits-coordination__vs__GLBA-6802ae-notice-governed SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 513.1
+350 bridged HIPAA-164-502a1i-to-individual__vs__GLBA-6802b1-opt-out-core SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 536.0
+375 bridged HIPAA-164-502d1-deidentify__vs__GLBA-6802be-opt-out-governed UNSAT {} 562.4
+400 bridged HIPAA-164-502j2-crime-victim-workforce__vs__GLBA-6802be-opt-out-governed-strict-e5 SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 589.3
+425 bridged HIPAA-164-506c3-payment__vs__GLBA-6802d-account-number SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 612.0
+450 bridged HIPAA-164-510b1ii-notification__vs__GLBA-6802a-notice-core SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 638.5
+475 bridged HIPAA-164-512b1ii-child-abuse__vs__GLBA-6802ae-notice-governed UNSAT {} 665.0
+500 bridged HIPAA-164-512c-abuse-report__vs__GLBA-6802b1-opt-out-core SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 694.1
+525 bridged HIPAA-164-512e1vi-subpoena-own-notice__vs__GLBA-6802be-opt-out-governed UNSAT {} 715.8
+550 bridged HIPAA-164-512f3i-victim-agrees__vs__GLBA-6802be-opt-out-governed-strict-e5 SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 748.2
+575 bridged HIPAA-164-512f6-emergency-crime-alert__vs__GLBA-6802d-account-number SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 766.5
+600 bridged HIPAA-164-512j1i-serious-threat__vs__GLBA-6802a-notice-core SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 788.1
+625 bridged HIPAA-164-512k1ii-veterans-separation__vs__GLBA-6802ae-notice-governed UNSAT {} 810.6
+650 bridged HIPAA-164-512k3-protective-services__vs__GLBA-6802b1-opt-out-core SAT {'HIPAA>GLBA': 'ACCEPTED', 'GLBA>HIPAA': 'ACCEPTED'} 832.1
+675 bridged HIPAA-164-512k6ii-benefits-coordination__vs__GLBA-6802be-opt-out-governed UNSAT {} 854.2
+{
+ "pair_folders": 696,
+ "elapsed_s": 872.0,
+ "workers": 4,
+ "opa": "Version: 1.21.2",
+ "literal": {
+  "pairs": 348,
+  "intake_accepted": 348,
+  "intake_equals_saved_model": 348,
+  "z3": {
+   "SAT": 348
+  },
+  "median_intake_s": 0.108,
+  "median_verify_s": 0.082,
+  "HIPAA>GLBA": {
+   "conflicting_pairs": 348,
+   "settled": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 348
+   },
+   "listed": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 348
+   },
+   "precedence_committed": 348,
+   "precedence_retired_a_rule": 0,
+   "lower_rule_wholly_inside_higher": 0,
+   "accepted_with_0_conflicts_left": 348,
+   "accepted_with_retired_rule": 0,
+   "settled_equals_listed": 348,
+   "settled_equals_precedence": 348,
+   "opa_compiles": 348,
+   "opa_probes": 1044,
+   "opa_probes_agree": 1044,
+   "median_settled_s": 0.6,
+   "max_settled_s": 1.442
+  },
+  "GLBA>HIPAA": {
+   "conflicting_pairs": 348,
+   "settled": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 348
+   },
+   "listed": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 348
+   },
+   "precedence_committed": 348,
+   "precedence_retired_a_rule": 0,
+   "lower_rule_wholly_inside_higher": 0,
+   "accepted_with_0_conflicts_left": 348,
+   "accepted_with_retired_rule": 0,
+   "settled_equals_listed": 348,
+   "settled_equals_precedence": 348,
+   "opa_compiles": 348,
+   "opa_probes": 1044,
+   "opa_probes_agree": 1044,
+   "median_settled_s": 0.594,
+   "max_settled_s": 1.937
+  }
+ },
+ "bridged": {
+  "pairs": 348,
+  "intake_accepted": 348,
+  "intake_equals_saved_model": 348,
+  "z3": {
+   "SAT": 232,
+   "UNSAT": 116
+  },
+  "median_intake_s": 0.118,
+  "median_verify_s": 0.079,
+  "HIPAA>GLBA": {
+   "conflicting_pairs": 232,
+   "settled": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 232
+   },
+   "listed": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 232
+   },
+   "precedence_committed": 232,
+   "precedence_retired_a_rule": 0,
+   "lower_rule_wholly_inside_higher": 0,
+   "accepted_with_0_conflicts_left": 232,
+   "accepted_with_retired_rule": 0,
+   "settled_equals_listed": 232,
+   "settled_equals_precedence": 232,
+   "opa_compiles": 232,
+   "opa_probes": 696,
+   "opa_probes_agree": 696,
+   "median_settled_s": 0.584,
+   "max_settled_s": 1.258
+  },
+  "GLBA>HIPAA": {
+   "conflicting_pairs": 232,
+   "settled": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 232
+   },
+   "listed": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 232
+   },
+   "precedence_committed": 232,
+   "precedence_retired_a_rule": 0,
+   "lower_rule_wholly_inside_higher": 0,
+   "accepted_with_0_conflicts_left": 232,
+   "accepted_with_retired_rule": 0,
+   "settled_equals_listed": 232,
+   "settled_equals_precedence": 232,
+   "opa_compiles": 232,
+   "opa_probes": 696,
+   "opa_probes_agree": 696,
+   "median_settled_s": 0.579,
+   "max_settled_s": 1.071
+  }
+ }
+}

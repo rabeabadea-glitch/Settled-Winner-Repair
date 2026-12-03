@@ -1,0 +1,5 @@
+A2_all_54_rules no_edit {'status': 'BASELINE_UNCHANGED', 'reason': None, 'committed': False, 'steps': 0, 'seconds': 0.0}
+A2_all_54_rules configured_precedence {'status': 'APPLIED', 'reason': 'AUTHORIZED_ORDER_COMPILED', 'committed': True, 'steps': 0, 'seconds': 15.85}
+A2_all_54_rules unchecked_subtraction {'status': 'UNFINISHED', 'reason': 'NO_AUTHORIZED_DIRECTION_FOR_REMAINING_CONFLICTS', 'committed': False, 'steps': 14, 'seconds': 382.18}
+A2_all_54_rules checked_listed {'status': 'REJECTED', 'reason': 'REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED', 'committed': False, 'steps': 11, 'seconds': 334.79}
+A2_all_54_rules checked_settled {'status': 'REJECTED', 'reason': 'REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED', 'committed': False, 'steps': 11, 'seconds': 307.08}

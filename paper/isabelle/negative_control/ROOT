@@ -1,0 +1,4 @@
+session Neg_Control = HOL +
+  options [document = false, timeout = 120]
+  theories
+    Neg

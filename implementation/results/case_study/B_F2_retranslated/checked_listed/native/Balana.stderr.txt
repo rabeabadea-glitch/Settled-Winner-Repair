@@ -1,0 +1,2 @@
+Picked up JAVA_TOOL_OPTIONS: [container network settings omitted]
+BALANA_BATCH rows=2006 engine_errors=0 java=21.0.12.1

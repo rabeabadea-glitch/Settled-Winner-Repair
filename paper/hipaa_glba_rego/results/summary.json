@@ -1,0 +1,111 @@
+{
+ "pair_folders": 696,
+ "elapsed_s": 872.0,
+ "workers": 4,
+ "opa": "Version: 1.21.2",
+ "literal": {
+  "pairs": 348,
+  "intake_accepted": 348,
+  "intake_equals_saved_model": 348,
+  "z3": {
+   "SAT": 348
+  },
+  "median_intake_s": 0.108,
+  "median_verify_s": 0.082,
+  "HIPAA>GLBA": {
+   "conflicting_pairs": 348,
+   "settled": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 348
+   },
+   "listed": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 348
+   },
+   "precedence_committed": 348,
+   "precedence_retired_a_rule": 0,
+   "lower_rule_wholly_inside_higher": 0,
+   "accepted_with_0_conflicts_left": 348,
+   "accepted_with_retired_rule": 0,
+   "settled_equals_listed": 348,
+   "settled_equals_precedence": 348,
+   "opa_compiles": 348,
+   "opa_probes": 1044,
+   "opa_probes_agree": 1044,
+   "median_settled_s": 0.6,
+   "max_settled_s": 1.442
+  },
+  "GLBA>HIPAA": {
+   "conflicting_pairs": 348,
+   "settled": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 348
+   },
+   "listed": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 348
+   },
+   "precedence_committed": 348,
+   "precedence_retired_a_rule": 0,
+   "lower_rule_wholly_inside_higher": 0,
+   "accepted_with_0_conflicts_left": 348,
+   "accepted_with_retired_rule": 0,
+   "settled_equals_listed": 348,
+   "settled_equals_precedence": 348,
+   "opa_compiles": 348,
+   "opa_probes": 1044,
+   "opa_probes_agree": 1044,
+   "median_settled_s": 0.594,
+   "max_settled_s": 1.937
+  }
+ },
+ "bridged": {
+  "pairs": 348,
+  "intake_accepted": 348,
+  "intake_equals_saved_model": 348,
+  "z3": {
+   "SAT": 232,
+   "UNSAT": 116
+  },
+  "median_intake_s": 0.118,
+  "median_verify_s": 0.079,
+  "HIPAA>GLBA": {
+   "conflicting_pairs": 232,
+   "settled": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 232
+   },
+   "listed": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 232
+   },
+   "precedence_committed": 232,
+   "precedence_retired_a_rule": 0,
+   "lower_rule_wholly_inside_higher": 0,
+   "accepted_with_0_conflicts_left": 232,
+   "accepted_with_retired_rule": 0,
+   "settled_equals_listed": 232,
+   "settled_equals_precedence": 232,
+   "opa_compiles": 232,
+   "opa_probes": 696,
+   "opa_probes_agree": 696,
+   "median_settled_s": 0.584,
+   "max_settled_s": 1.258
+  },
+  "GLBA>HIPAA": {
+   "conflicting_pairs": 232,
+   "settled": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 232
+   },
+   "listed": {
+    "ACCEPTED / BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 232
+   },
+   "precedence_committed": 232,
+   "precedence_retired_a_rule": 0,
+   "lower_rule_wholly_inside_higher": 0,
+   "accepted_with_0_conflicts_left": 232,
+   "accepted_with_retired_rule": 0,
+   "settled_equals_listed": 232,
+   "settled_equals_precedence": 232,
+   "opa_compiles": 232,
+   "opa_probes": 696,
+   "opa_probes_agree": 696,
+   "median_settled_s": 0.579,
+   "max_settled_s": 1.071
+  }
+ }
+}

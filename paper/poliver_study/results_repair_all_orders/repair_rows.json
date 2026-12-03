@@ -1,0 +1,2466 @@
+[
+ {
+  "group": "Conflicts/Easy",
+  "order": "P01>P02>P03>P04",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 4,
+   "Permit": 3
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 3.91
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P01>P02>P04>P03",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 3,
+   "Permit": 4
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 8,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 4.53
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P01>P03>P02>P04",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 4,
+   "Permit": 3
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 3.29
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P01>P03>P04>P02",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 4,
+   "Permit": 3
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 5.27
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P01>P04>P02>P03",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 3,
+   "Permit": 4
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 8,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 4.91
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P01>P04>P03>P02",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 3,
+   "Permit": 4
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 6.96
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P02>P01>P03>P04",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 3,
+   "Deny": 4
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 9.57
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P02>P01>P04>P03",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 4,
+   "Deny": 3
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 8,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 10.28
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P02>P03>P01>P04",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 2,
+   "Deny": 5
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 2,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 5.42
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P02>P03>P04>P01",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 3,
+   "Deny": 4
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 2,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 5.66
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P02>P04>P01>P03",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 5,
+   "Deny": 2
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 10,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-3"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 10,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 10,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 11.09
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P02>P04>P03>P01",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 4,
+   "Deny": 3
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 10,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-3"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 10,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 2,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 10.94
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P03>P01>P02>P04",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 5,
+   "Permit": 2
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 2,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 3.03
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P03>P01>P04>P02",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 5,
+   "Permit": 2
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 2,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 2.77
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P03>P02>P01>P04",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 2,
+   "Deny": 5
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 2,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 2.8
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P03>P02>P04>P01",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 3,
+   "Deny": 4
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 2,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 3.69
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P03>P04>P01>P02",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 4,
+   "Permit": 3
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 2,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 3.16
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P03>P04>P02>P01",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 3,
+   "Deny": 4
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 2,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 3.1
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P04>P01>P02>P03",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 2,
+   "Permit": 5
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 10,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 8.59
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P04>P01>P03>P02",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 2,
+   "Permit": 5
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 7.16
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P04>P02>P01>P03",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 5,
+   "Deny": 2
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 10,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-3"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 10,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 10,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 13.29
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P04>P02>P03>P01",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 4,
+   "Deny": 3
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 10,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-3"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 10,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 2,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 10.37
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P04>P03>P01>P02",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 3,
+   "Permit": 4
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 2,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 5.82
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P04>P03>P02>P01",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 4,
+   "Deny": 3
+  },
+  "sat_pairs_before": 10,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 2,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 6.95
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P01>P02>P03>P04",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 3,
+   "Deny": 4
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 3.17
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P01>P02>P04>P03",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 3,
+   "Deny": 4
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 3.19
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P01>P03>P02>P04",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 4,
+   "Deny": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 3.26
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P01>P03>P04>P02",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 4,
+   "Deny": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 3.35
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P01>P04>P02>P03",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 3,
+   "Deny": 4
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 3.15
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P01>P04>P03>P02",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 4,
+   "Deny": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 1,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 3.24
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P02>P01>P03>P04",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 4,
+   "Permit": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 7.75
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P02>P01>P04>P03",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 4,
+   "Permit": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 7.1
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P02>P03>P01>P04",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 4,
+   "Permit": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 8,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-3"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 8,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 8,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 9.27
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P02>P03>P04>P01",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 4,
+   "Permit": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-3"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 8,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 10.98
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P02>P04>P01>P03",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 4,
+   "Permit": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-3",
+    "doc-request-4"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 11.8
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P02>P04>P03>P01",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 4,
+   "Permit": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-3"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 8,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 11.43
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P03>P01>P02>P04",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 4,
+   "Deny": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-1",
+    "doc-request-2"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 7.82
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P03>P01>P04>P02",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 4,
+   "Deny": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-1",
+    "doc-request-2"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 7.24
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P03>P02>P01>P04",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 3,
+   "Permit": 4
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-1"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 8,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 8.55
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P03>P02>P04>P01",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 3,
+   "Permit": 4
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-1"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 10.05
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P03>P04>P01>P02",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 4,
+   "Deny": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-1",
+    "doc-request-2"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 5,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 7.96
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P03>P04>P02>P01",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 3,
+   "Permit": 4
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-1"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 12.9
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P04>P01>P02>P03",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 3,
+   "Deny": 4
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 9.49
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P04>P01>P03>P02",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 4,
+   "Deny": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 6,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 7.3
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P04>P02>P01>P03",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 4,
+   "Permit": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-3",
+    "doc-request-4"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 11.83
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P04>P02>P03>P01",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 4,
+   "Permit": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-3"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 8,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 12.57
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P04>P03>P01>P02",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Permit": 4,
+   "Deny": 3
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-1",
+    "doc-request-2"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 4,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 8.36
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P04>P03>P02>P01",
+  "rules": 8,
+  "requirements": 7,
+  "requirement_kinds": {
+   "Deny": 3,
+   "Permit": 4
+  },
+  "sat_pairs_before": 9,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null,
+   "failing_requirements": [
+    "doc-request-1"
+   ]
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 9,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+   "committed": false,
+   "steps": 7,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 11.19
+ },
+ {
+  "group": "Conflicts/Hard",
+  "order": "P02>P04",
+  "rules": 4,
+  "requirements": 2,
+  "requirement_kinds": {
+   "Permit": 1,
+   "Deny": 1
+  },
+  "sat_pairs_before": 2,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "ACCEPTED",
+   "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+   "committed": true,
+   "steps": 2,
+   "after_sha256": "2793f66acede2f605e40090ff0622d2024bcbdf9a5395589b7cd9af090f56854",
+   "sat_pairs_after": 0,
+   "retired_rules": []
+  },
+  "settled_reversed_rules": {
+   "status": "ACCEPTED",
+   "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+   "committed": true,
+   "steps": 2,
+   "after_sha256": "b4fbc6e0dc9f44f6a73f33d11efcf37cf1f6a7e1163f240b24d3b635599e31cf"
+  },
+  "listed": {
+   "status": "ACCEPTED",
+   "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+   "committed": true,
+   "steps": 2,
+   "after_sha256": "2793f66acede2f605e40090ff0622d2024bcbdf9a5395589b7cd9af090f56854"
+  },
+  "listed_reversed_rules": {
+   "status": "ACCEPTED",
+   "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+   "committed": true,
+   "steps": 2,
+   "after_sha256": "b4fbc6e0dc9f44f6a73f33d11efcf37cf1f6a7e1163f240b24d3b635599e31cf"
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "settled_equals_precedence": true,
+  "settled_vs_precedence_z3": {
+   "Permit": "UNSAT",
+   "Deny": "UNSAT"
+  },
+  "seconds": 1.46
+ },
+ {
+  "group": "Conflicts/Hard",
+  "order": "P04>P02",
+  "rules": 4,
+  "requirements": 2,
+  "requirement_kinds": {
+   "Deny": 1,
+   "Permit": 1
+  },
+  "sat_pairs_before": 2,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "ACCEPTED",
+   "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+   "committed": true,
+   "steps": 2,
+   "after_sha256": "9d973eebea497eca66f14166296e431435af7fee0537c4a9baf26d81c76f44cc",
+   "sat_pairs_after": 0,
+   "retired_rules": []
+  },
+  "settled_reversed_rules": {
+   "status": "ACCEPTED",
+   "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+   "committed": true,
+   "steps": 2,
+   "after_sha256": "abd0782a85fd748222e7a1053d4d6f9d54719fdcf6f037185166354a25d70c1c"
+  },
+  "listed": {
+   "status": "ACCEPTED",
+   "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+   "committed": true,
+   "steps": 2,
+   "after_sha256": "9d973eebea497eca66f14166296e431435af7fee0537c4a9baf26d81c76f44cc"
+  },
+  "listed_reversed_rules": {
+   "status": "ACCEPTED",
+   "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+   "committed": true,
+   "steps": 2,
+   "after_sha256": "abd0782a85fd748222e7a1053d4d6f9d54719fdcf6f037185166354a25d70c1c"
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "settled_equals_precedence": true,
+  "settled_vs_precedence_z3": {
+   "Permit": "UNSAT",
+   "Deny": "UNSAT"
+  },
+  "seconds": 1.48
+ },
+ {
+  "group": "Combined (completeness - conflicts)",
+  "order": "P01>P02",
+  "rules": 4,
+  "requirements": 1,
+  "requirement_kinds": {
+   "Permit": 1
+  },
+  "sat_pairs_before": 1,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "BOTH_RESTRICTION_AND_ACCESS_CONTRACTS_REQUIRED",
+   "committed": false,
+   "steps": 0,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "BOTH_RESTRICTION_AND_ACCESS_CONTRACTS_REQUIRED",
+   "committed": false,
+   "steps": 0,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "BOTH_RESTRICTION_AND_ACCESS_CONTRACTS_REQUIRED",
+   "committed": false,
+   "steps": 0,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "BOTH_RESTRICTION_AND_ACCESS_CONTRACTS_REQUIRED",
+   "committed": false,
+   "steps": 0,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 0.12
+ },
+ {
+  "group": "Combined (completeness - conflicts)",
+  "order": "P02>P01",
+  "rules": 4,
+  "requirements": 1,
+  "requirement_kinds": {
+   "Deny": 1
+  },
+  "sat_pairs_before": 1,
+  "precedence": {
+   "status": "APPLIED",
+   "final_label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE"
+  },
+  "settled": {
+   "status": "REJECTED",
+   "reason": "BOTH_RESTRICTION_AND_ACCESS_CONTRACTS_REQUIRED",
+   "committed": false,
+   "steps": 0,
+   "after_sha256": null
+  },
+  "settled_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "BOTH_RESTRICTION_AND_ACCESS_CONTRACTS_REQUIRED",
+   "committed": false,
+   "steps": 0,
+   "after_sha256": null
+  },
+  "listed": {
+   "status": "REJECTED",
+   "reason": "BOTH_RESTRICTION_AND_ACCESS_CONTRACTS_REQUIRED",
+   "committed": false,
+   "steps": 0,
+   "after_sha256": null
+  },
+  "listed_reversed_rules": {
+   "status": "REJECTED",
+   "reason": "BOTH_RESTRICTION_AND_ACCESS_CONTRACTS_REQUIRED",
+   "committed": false,
+   "steps": 0,
+   "after_sha256": null
+  },
+  "settled_order_independent": true,
+  "listed_order_independent": true,
+  "seconds": 0.14
+ }
+]

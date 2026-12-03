@@ -1,0 +1,4937 @@
+{
+  "commit": "9d7a7fe55529326bf4b734f65c3eef07bd707d3f",
+  "files_scanned": 16,
+  "eligible": [
+    [
+      "boza_rtr_config.txt",
+      "100"
+    ],
+    [
+      "bozb_rtr_config.txt",
+      "100"
+    ],
+    [
+      "goza_rtr_config.txt",
+      "100"
+    ],
+    [
+      "gozb_rtr_config.txt",
+      "100"
+    ],
+    [
+      "poza_rtr_config.txt",
+      "100"
+    ],
+    [
+      "pozb_rtr_config.txt",
+      "100"
+    ],
+    [
+      "yoza_rtr_config.txt",
+      "101"
+    ],
+    [
+      "yozb_rtr_config.txt",
+      "101"
+    ]
+  ],
+  "unsupported": [],
+  "cases": [
+    {
+      "file": "boza_rtr_config.txt",
+      "sha256": "d83f61a3786d664332ba06cbd6c178830b729f5d5fe96b3a28c348dca5b0e694",
+      "acl": "100",
+      "lines": [
+        3,
+        4,
+        5
+      ],
+      "effects": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "atoms": [
+        [
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "targets": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "results": [
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        }
+      ]
+    },
+    {
+      "file": "bozb_rtr_config.txt",
+      "sha256": "50623a45c887da0a4f92c6a7655ba7e905ddb891ebeaee7711bcf131059e65e8",
+      "acl": "100",
+      "lines": [
+        4,
+        5,
+        6
+      ],
+      "effects": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "atoms": [
+        [
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "targets": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "results": [
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        }
+      ]
+    },
+    {
+      "file": "goza_rtr_config.txt",
+      "sha256": "4d51125a102adfae5c3b3dec9d61d025f63b45cb40be48f419284d255beca223",
+      "acl": "100",
+      "lines": [
+        3,
+        4,
+        5
+      ],
+      "effects": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "atoms": [
+        [
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "targets": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "results": [
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        }
+      ]
+    },
+    {
+      "file": "gozb_rtr_config.txt",
+      "sha256": "f29c9588bd7d3c1ce682f3853dfe5a97c96f72a43fd249e6f8eb287195ed2ad8",
+      "acl": "100",
+      "lines": [
+        3,
+        4,
+        5
+      ],
+      "effects": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "atoms": [
+        [
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "targets": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "results": [
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        }
+      ]
+    },
+    {
+      "file": "poza_rtr_config.txt",
+      "sha256": "b6dd8599960571facf92a4e4f2734066a8b9d839d48132500ca8ac56a5a8e0ff",
+      "acl": "100",
+      "lines": [
+        3,
+        4,
+        5
+      ],
+      "effects": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "atoms": [
+        [
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "targets": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "results": [
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        }
+      ]
+    },
+    {
+      "file": "pozb_rtr_config.txt",
+      "sha256": "6826f5783ba3a808d995a20f4d355eb5a9887f12e83204c6adce71bf75c0efce",
+      "acl": "100",
+      "lines": [
+        3,
+        4,
+        5
+      ],
+      "effects": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "atoms": [
+        [
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "targets": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "results": [
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        }
+      ]
+    },
+    {
+      "file": "yoza_rtr_config.txt",
+      "sha256": "0f3e861c4cbc993df9a23e9ff455ec0558fd527e8dd6309fcb603a584b3b6539",
+      "acl": "101",
+      "lines": [
+        57,
+        58,
+        59
+      ],
+      "effects": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "atoms": [
+        [
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "targets": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "results": [
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        }
+      ]
+    },
+    {
+      "file": "yozb_rtr_config.txt",
+      "sha256": "913eef4fd12d8fd413caeaa7d47cb04d46971a5c292bff9e43741042a8e8f91a",
+      "acl": "101",
+      "lines": [
+        30,
+        31,
+        32
+      ],
+      "effects": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "atoms": [
+        [
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ],
+      "targets": [
+        "Permit",
+        "Deny",
+        "Permit"
+      ],
+      "results": [
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R2",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R1",
+            "R3",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R1",
+            "R3"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R2",
+            "R3",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R1",
+            "R2"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "listed",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "sorted",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R1": [
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R3": [
+              0,
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        },
+        {
+          "mode": "settled",
+          "order": [
+            "R3",
+            "R2",
+            "R1"
+          ],
+          "committed": true,
+          "reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+          "steps": 2,
+          "rule_regions": {
+            "R3": [
+              0,
+              2
+            ],
+            "R2": [
+              1
+            ],
+            "R1": [
+              2
+            ]
+          },
+          "score": {
+            "target_mismatches": 0,
+            "ordinary_label_differences": 0,
+            "contract_violations": 0,
+            "conflict_requests": 0,
+            "pure_decision_changes": 0,
+            "retired_rules": [],
+            "decision_signature": "795facc4dcd03b761f376d1c6024c98a18e68645d875122110a31a0dc011c5c4"
+          }
+        }
+      ]
+    }
+  ]
+}

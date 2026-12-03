@@ -1,0 +1,7 @@
+session PCProof_Thesis = HOL +
+  description "Machine-checked versions of the Chapter 4 propositions of the PCProof thesis."
+  options [document = false, timeout = 300]
+  theories
+    Regions
+    Expr
+    Settled

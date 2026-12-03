@@ -1,0 +1,24 @@
+{
+ "scenario": "B2_F2_retranslated_F13_retired",
+ "orders": 9,
+ "seed": 20261027,
+ "listed": {
+  "accepted": 5,
+  "runs": 9,
+  "reasons": {
+   "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED": 4,
+   "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 5
+  },
+  "same_decisions_as_frozen_settled": 5,
+  "median_seconds": 332.8
+ },
+ "settled": {
+  "accepted": 9,
+  "runs": 9,
+  "reasons": {
+   "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 9
+  },
+  "same_decisions_as_frozen_settled": 9,
+  "median_seconds": 349.2
+ }
+}

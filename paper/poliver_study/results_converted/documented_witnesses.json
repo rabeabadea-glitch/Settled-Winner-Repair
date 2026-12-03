@@ -1,0 +1,478 @@
+[
+ {
+  "group": "Conflicts/Easy",
+  "label": "a",
+  "permit_policy": "P02",
+  "deny_policy": "P01",
+  "request": {
+   "subject.role": "delegated_guest",
+   "subject.type": "regular_user",
+   "resource.type": "meeting_room",
+   "action-id": "open_room",
+   "special-event": "conference"
+  },
+  "z3": "SAT",
+  "notes": [
+   "subject.type=regular_user not in any policy, read as OTHER"
+  ]
+ },
+ {
+  "group": "Conflicts/Easy",
+  "label": "b",
+  "permit_policy": "P01",
+  "deny_policy": "P02",
+  "request": {
+   "subject.role": "graduate_student",
+   "subject.type": "regular_user",
+   "resource.type": "meeting_room",
+   "action-id": "open_room",
+   "special-event": "conference"
+  },
+  "z3": "SAT",
+  "notes": [
+   "subject.type=regular_user not in any policy, read as OTHER"
+  ]
+ },
+ {
+  "group": "Conflicts/Easy",
+  "label": "c",
+  "permit_policy": "P01",
+  "deny_policy": "P03",
+  "request": {
+   "subject.role": "employee_staff",
+   "subject.type": "regular_user",
+   "resource.type": "meeting_room",
+   "action-id": "open_room"
+  },
+  "z3": "SAT",
+  "notes": [
+   "subject.type=regular_user not in any policy, read as OTHER"
+  ]
+ },
+ {
+  "group": "Conflicts/Easy",
+  "label": "d",
+  "permit_policy": "P02",
+  "deny_policy": "P03",
+  "request": {
+   "subject.role": "delegated_guest",
+   "subject.type": "visitor_guest",
+   "resource.type": "meeting_room",
+   "action-id": "open_room",
+   "special-event": "conference"
+  },
+  "z3": "SAT",
+  "notes": []
+ },
+ {
+  "group": "Conflicts/Easy",
+  "label": "e",
+  "permit_policy": "P03",
+  "deny_policy": "P02",
+  "request": {
+   "subject.role": "administrative_staff",
+   "subject.type": "regular_user",
+   "resource.type": "meeting_room",
+   "action-id": "open_room",
+   "special-event": "conference"
+  },
+  "z3": "SAT",
+  "notes": [
+   "subject.type=regular_user not in any policy, read as OTHER"
+  ]
+ },
+ {
+  "group": "Conflicts/Easy",
+  "label": "f",
+  "permit_policy": "P04",
+  "deny_policy": "P01",
+  "request": {
+   "subject.role": "(absent)",
+   "subject.type": "(absent)",
+   "resource.type": "meeting_room",
+   "action-id": "open_room",
+   "special-event": "exam_session"
+  },
+  "z3": "SAT",
+  "notes": [
+   "subject.role=(absent) not in any policy, read as OTHER",
+   "subject.type=(absent) not in any policy, read as OTHER"
+  ]
+ },
+ {
+  "group": "Conflicts/Easy",
+  "label": "g",
+  "permit_policy": "P04",
+  "deny_policy": "P03",
+  "request": {
+   "subject.role": "building_administrator",
+   "subject.type": "administrator",
+   "resource.type": "meeting_room",
+   "action-id": "open_room",
+   "special-event": "exam_session"
+  },
+  "z3": "SAT",
+  "notes": [
+   "subject.role=building_administrator not in any policy, read as OTHER",
+   "subject.type=administrator not in any policy, read as OTHER"
+  ]
+ },
+ {
+  "label": "a",
+  "policies": [
+   2,
+   1
+  ],
+  "request": {
+   "subject.role": "system_administrator",
+   "resource.type": "smart_lock",
+   "action-id": "unlock_door",
+   "physical-location": "restricted_area",
+   "security-level": "normal",
+   "device-trust-level": "high_trust",
+   "occupancy": "5",
+   "capacity": "50"
+  },
+  "decisions": {
+   "1": "Permit",
+   "2": "Deny"
+  },
+  "status": "POLICY_REJECTED"
+ },
+ {
+  "label": "b",
+  "policies": [
+   2,
+   1
+  ],
+  "request": {
+   "subject.role": "security_guard",
+   "resource.type": "smart_lock",
+   "action-id": "unlock_door",
+   "physical-location": "restricted_area",
+   "security-level": "lockdown",
+   "device-trust-level": "high_trust",
+   "occupancy": "5",
+   "capacity": "50"
+  },
+  "decisions": {
+   "1": "Deny",
+   "2": "Permit"
+  },
+  "status": "POLICY_REJECTED"
+ },
+ {
+  "label": "c",
+  "policies": [
+   3,
+   1
+  ],
+  "request": {
+   "subject.role": "facility_manager",
+   "resource.type": "smart_lock",
+   "action-id": "unlock_door",
+   "physical-location": "server_room_area",
+   "security-level": "normal",
+   "device-trust-level": "high_trust",
+   "current-time": "10:00:00",
+   "occupancy": "5",
+   "capacity": "50"
+  },
+  "decisions": {
+   "1": "Permit",
+   "3": "Deny"
+  },
+  "status": "POLICY_REJECTED"
+ },
+ {
+  "label": "d",
+  "policies": [
+   3,
+   1
+  ],
+  "request": {
+   "subject.role": "system_administrator",
+   "resource.type": "smart_lock",
+   "action-id": "unlock_door",
+   "physical-location": "server_room_area",
+   "security-level": "lockdown",
+   "device-trust-level": "high_trust",
+   "current-time": "10:00:00",
+   "occupancy": "5",
+   "capacity": "50"
+  },
+  "decisions": {
+   "1": "Deny",
+   "3": "Permit"
+  },
+  "status": "POLICY_REJECTED"
+ },
+ {
+  "label": "e",
+  "policies": [
+   4,
+   1
+  ],
+  "request": {
+   "subject.role": "emergency_response_officer",
+   "subject.type": "administrator",
+   "resource.type": "smart_lock",
+   "action-id": "unlock_door",
+   "security-level": "lockdown",
+   "device-trust-level": "high_trust",
+   "occupancy": "5",
+   "capacity": "50"
+  },
+  "decisions": {
+   "1": "Deny",
+   "4": "Permit"
+  },
+  "status": "POLICY_REJECTED"
+ },
+ {
+  "group": "Conflicts/Hard",
+  "label": "f",
+  "permit_policy": "P02",
+  "deny_policy": "P04",
+  "request": {
+   "subject.role": "security_guard",
+   "subject.type": "regular_user",
+   "resource.type": "smart_lock",
+   "action-id": "unlock_door",
+   "physical-location": "restricted_area",
+   "security-level": "lockdown",
+   "device-trust-level": "high_trust",
+   "occupancy": "5",
+   "capacity": "50"
+  },
+  "z3": "SAT",
+  "notes": [
+   "subject.type=regular_user not in any policy, read as OTHER",
+   "unmapped occupancy",
+   "unmapped capacity"
+  ]
+ },
+ {
+  "group": "Conflicts/Hard",
+  "label": "g",
+  "permit_policy": "P04",
+  "deny_policy": "P02",
+  "request": {
+   "subject.role": "emergency_response_officer",
+   "subject.type": "administrator",
+   "resource.type": "smart_lock",
+   "action-id": "unlock_door",
+   "physical-location": "restricted_area",
+   "security-level": "lockdown",
+   "device-trust-level": "high_trust",
+   "occupancy": "5",
+   "capacity": "50"
+  },
+  "z3": "SAT",
+  "notes": [
+   "subject.type=administrator not in any policy, read as OTHER",
+   "unmapped occupancy",
+   "unmapped capacity"
+  ]
+ },
+ {
+  "label": "h",
+  "policies": [
+   4,
+   3
+  ],
+  "request": {
+   "subject.role": "system_administrator",
+   "subject.type": "administrator",
+   "resource.type": "smart_lock",
+   "action-id": "unlock_door",
+   "physical-location": "server_room_area",
+   "security-level": "lockdown",
+   "device-trust-level": "high_trust",
+   "current-time": "10:00:00",
+   "occupancy": "5",
+   "capacity": "50"
+  },
+  "decisions": {
+   "3": "Permit",
+   "4": "Deny"
+  },
+  "status": "POLICY_REJECTED"
+ },
+ {
+  "label": "i",
+  "policies": [
+   4,
+   3
+  ],
+  "request": {
+   "subject.role": "emergency_response_officer",
+   "subject.type": "administrator",
+   "resource.type": "smart_lock",
+   "action-id": "unlock_door",
+   "physical-location": "server_room_area",
+   "security-level": "lockdown",
+   "device-trust-level": "high_trust",
+   "current-time": "10:00:00",
+   "occupancy": "5",
+   "capacity": "50"
+  },
+  "decisions": {
+   "3": "Deny",
+   "4": "Permit"
+  },
+  "status": "POLICY_REJECTED"
+ },
+ {
+  "group": "Conflicts/Medium",
+  "label": "a",
+  "permit_policy": "P01",
+  "deny_policy": "P02",
+  "request": {
+   "subject.role": "phd_student",
+   "resource.type": "lab",
+   "resource.sensitivity-level": "restricted",
+   "action-id": "enter_lab",
+   "subject.affiliation-group": "(absent)"
+  },
+  "z3": "SAT",
+  "notes": [
+   "subject.affiliation-group=(absent) not in any policy, read as OTHER"
+  ]
+ },
+ {
+  "group": "Conflicts/Medium",
+  "label": "b",
+  "permit_policy": "P02",
+  "deny_policy": "P01",
+  "request": {
+   "subject.role": "security_staff",
+   "subject.affiliation-group": "security_team",
+   "resource.type": "lab",
+   "resource.sensitivity-level": "restricted",
+   "action-id": "enter_lab"
+  },
+  "z3": "SAT",
+  "notes": []
+ },
+ {
+  "group": "Conflicts/Medium",
+  "label": "c",
+  "permit_policy": "P03",
+  "deny_policy": "P01",
+  "request": {
+   "subject.role": "undergraduate_student",
+   "subject.affiliation-group": "computer_science_department",
+   "resource.type": "lab",
+   "action-id": "enter_lab",
+   "time-calendar": "office_hours"
+  },
+  "z3": "SAT",
+  "notes": [
+   "subject.affiliation-group=computer_science_department not in any policy, read as OTHER"
+  ]
+ },
+ {
+  "group": "Conflicts/Medium",
+  "label": "d",
+  "permit_policy": "P01",
+  "deny_policy": "P03",
+  "request": {
+   "subject.role": "phd_student",
+   "subject.affiliation-group": "research_lab_ai",
+   "resource.type": "lab",
+   "action-id": "enter_lab",
+   "time-calendar": "weekend_only"
+  },
+  "z3": "SAT",
+  "notes": [
+   "subject.affiliation-group=research_lab_ai not in any policy, read as OTHER"
+  ]
+ },
+ {
+  "group": "Conflicts/Medium",
+  "label": "e",
+  "permit_policy": "P03",
+  "deny_policy": "P02",
+  "request": {
+   "subject.role": "security_staff",
+   "subject.affiliation-group": "computer_science_department",
+   "resource.type": "lab",
+   "resource.sensitivity-level": "restricted",
+   "action-id": "enter_lab",
+   "time-calendar": "weekend_only"
+  },
+  "z3": "SAT",
+  "notes": [
+   "subject.affiliation-group=computer_science_department not in any policy, read as OTHER"
+  ]
+ },
+ {
+  "group": "Conflicts/Medium",
+  "label": "f",
+  "permit_policy": "P04",
+  "deny_policy": "P01",
+  "request": {
+   "subject.role": "contractor_vendor",
+   "subject.affiliation-group": "external_contractor_group",
+   "resource.type": "lab",
+   "resource.sensitivity-level": "internal",
+   "action-id": "enter_lab",
+   "time-calendar": "office_hours"
+  },
+  "z3": "SAT",
+  "notes": []
+ },
+ {
+  "group": "Conflicts/Medium",
+  "label": "g",
+  "permit_policy": "P01",
+  "deny_policy": "P04",
+  "request": {
+   "subject.role": "phd_student",
+   "subject.affiliation-group": "research_lab_ai",
+   "resource.type": "lab",
+   "resource.sensitivity-level": "internal",
+   "action-id": "enter_lab",
+   "time-calendar": "office_hours"
+  },
+  "z3": "SAT",
+  "notes": [
+   "subject.affiliation-group=research_lab_ai not in any policy, read as OTHER"
+  ]
+ },
+ {
+  "group": "Conflicts/Medium",
+  "label": "h",
+  "permit_policy": "P03",
+  "deny_policy": "P04",
+  "request": {
+   "subject.role": "phd_student",
+   "subject.affiliation-group": "research_lab_ai",
+   "resource.type": "lab",
+   "resource.sensitivity-level": "internal",
+   "action-id": "enter_lab",
+   "time-calendar": "office_hours"
+  },
+  "z3": "SAT",
+  "notes": [
+   "subject.affiliation-group=research_lab_ai not in any policy, read as OTHER"
+  ]
+ },
+ {
+  "group": "Conflicts/Medium",
+  "label": "i",
+  "permit_policy": "P04",
+  "deny_policy": "P03",
+  "request": {
+   "subject.role": "contractor_vendor",
+   "subject.affiliation-group": "external_contractor_group",
+   "resource.type": "lab",
+   "resource.sensitivity-level": "internal",
+   "action-id": "enter_lab",
+   "time-calendar": "office_hours"
+  },
+  "z3": "SAT",
+  "notes": []
+ }
+]

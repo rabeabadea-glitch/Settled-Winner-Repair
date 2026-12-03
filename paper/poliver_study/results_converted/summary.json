@@ -1,0 +1,214 @@
+{
+ "Conflicts/Easy": {
+  "files": 4,
+  "accepted": [
+   "P01",
+   "P02",
+   "P03",
+   "P04"
+  ],
+  "rejected": {},
+  "documented_conflicting_pairs": [
+   "P01-P02",
+   "P01-P03",
+   "P01-P04",
+   "P02-P03",
+   "P03-P04"
+  ],
+  "label": "CONFLICTS_PRESENT",
+  "eligible_rule_pairs": 12,
+  "rule_pair_status": {
+   "SAT": 10,
+   "UNSAT": 2
+  },
+  "policy_pairs": 6,
+  "z3_conflicting_pairs": [
+   "P01-P02",
+   "P01-P03",
+   "P01-P04",
+   "P02-P03",
+   "P03-P04"
+  ],
+  "agree_conflict": 5,
+  "z3_only": [],
+  "docs_only": [],
+  "agree_no_conflict": 1,
+  "elapsed_ms": 199,
+  "documented_witnesses": 7,
+  "witness_status": {
+   "SAT": 7
+  }
+ },
+ "Conflicts/Hard": {
+  "files": 4,
+  "accepted": [
+   "P02",
+   "P04"
+  ],
+  "rejected": {
+   "P01": "Unsupported: Require attribute-to-constant comparison",
+   "P03": "Unsupported: Comparison arity"
+  },
+  "documented_conflicting_pairs": [
+   "P01-P02",
+   "P01-P03",
+   "P01-P04",
+   "P02-P04",
+   "P03-P04"
+  ],
+  "label": "CONFLICTS_PRESENT",
+  "eligible_rule_pairs": 2,
+  "rule_pair_status": {
+   "SAT": 2
+  },
+  "policy_pairs": 1,
+  "z3_conflicting_pairs": [
+   "P02-P04"
+  ],
+  "agree_conflict": 1,
+  "z3_only": [],
+  "docs_only": [],
+  "agree_no_conflict": 0,
+  "elapsed_ms": 42,
+  "documented_witnesses": 9,
+  "witness_status": {
+   "POLICY_REJECTED": 7,
+   "SAT": 2
+  }
+ },
+ "Conflicts/Medium": {
+  "files": 4,
+  "accepted": [
+   "P01",
+   "P02",
+   "P03",
+   "P04"
+  ],
+  "rejected": {},
+  "documented_conflicting_pairs": [
+   "P01-P02",
+   "P01-P03",
+   "P01-P04",
+   "P02-P03",
+   "P03-P04"
+  ],
+  "label": "CONFLICTS_PRESENT",
+  "eligible_rule_pairs": 12,
+  "rule_pair_status": {
+   "SAT": 9,
+   "UNSAT": 3
+  },
+  "policy_pairs": 6,
+  "z3_conflicting_pairs": [
+   "P01-P02",
+   "P01-P03",
+   "P01-P04",
+   "P02-P03",
+   "P03-P04"
+  ],
+  "agree_conflict": 5,
+  "z3_only": [],
+  "docs_only": [],
+  "agree_no_conflict": 1,
+  "elapsed_ms": 194,
+  "documented_witnesses": 9,
+  "witness_status": {
+   "SAT": 9
+  }
+ },
+ "Combined (completeness - conflicts)": {
+  "files": 3,
+  "accepted": [
+   "P01",
+   "P02"
+  ],
+  "rejected": {
+   "P03": "Unsupported: Unsupported scalar Apply"
+  },
+  "documented_conflicting_pairs": [
+   "P01-P02",
+   "P01-P03",
+   "P02-P03"
+  ],
+  "label": "CONFLICTS_PRESENT",
+  "eligible_rule_pairs": 2,
+  "rule_pair_status": {
+   "SAT": 1,
+   "UNSAT": 1
+  },
+  "policy_pairs": 1,
+  "z3_conflicting_pairs": [
+   "P01-P02"
+  ],
+  "agree_conflict": 1,
+  "z3_only": [],
+  "docs_only": [],
+  "agree_no_conflict": 0,
+  "elapsed_ms": 45,
+  "documented_witnesses": 0,
+  "witness_status": {}
+ },
+ "Completeness/Easy": {
+  "files": 4,
+  "accepted": [
+   "P01",
+   "P02",
+   "P03",
+   "P04"
+  ],
+  "rejected": {},
+  "documented_conflicting_pairs": [],
+  "label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE",
+  "eligible_rule_pairs": 12,
+  "rule_pair_status": {
+   "UNSAT": 12
+  },
+  "policy_pairs": 6,
+  "z3_conflicting_pairs": [],
+  "agree_conflict": 0,
+  "z3_only": [],
+  "docs_only": [],
+  "agree_no_conflict": 6,
+  "elapsed_ms": 156,
+  "documented_witnesses": 0,
+  "witness_status": {}
+ },
+ "Completeness/Hard": {
+  "files": 4,
+  "accepted": [
+   "P04"
+  ],
+  "rejected": {
+   "P01": "UnsupportedDateTime: Require explicit timezone and zero to three fractional second digits",
+   "P02": "Unsupported: Unsupported scalar Apply",
+   "P03": "Unsupported: Unsupported scalar Apply"
+  },
+  "documented_conflicting_pairs": []
+ },
+ "Completeness/Medium": {
+  "files": 4,
+  "accepted": [
+   "P01",
+   "P03"
+  ],
+  "rejected": {
+   "P02": "Unsupported: Comparison arity",
+   "P04": "Unsupported: Comparison arity"
+  },
+  "documented_conflicting_pairs": [],
+  "label": "CROSS_SOURCE_CONFLICT_FREE_WITHIN_SCOPE",
+  "eligible_rule_pairs": 2,
+  "rule_pair_status": {
+   "UNSAT": 2
+  },
+  "policy_pairs": 1,
+  "z3_conflicting_pairs": [],
+  "agree_conflict": 0,
+  "z3_only": [],
+  "docs_only": [],
+  "agree_no_conflict": 1,
+  "elapsed_ms": 35,
+  "documented_witnesses": 0,
+  "witness_status": {}
+ }
+}

@@ -1,0 +1,26 @@
+﻿Started at Fri Nov 20 22:41:04 GMT+3 2026 (polyml-5.9.2_x86_64_32-windows on Rabea)
+ISABELLE_TOOL_JAVA_OPTIONS="-Djava.awt.headless=true -Xms512m -Xmx4g -Xss16m"
+ISABELLE_BUILD_OPTIONS=""
+
+ML_PLATFORM="x86_64_32-windows"
+ML_HOME="/cygdrive/c/Users/rabea/Isabelle2026/contrib/polyml-5.9.2-6/x86_64_32-windows"
+ML_SYSTEM="polyml-5.9.2"
+ML_OPTIONS="--minheap 500 --enablegcsharing"
+
+Session Pure/Pure
+Session Misc/Tools
+Session HOL/HOL (main)
+Session Unsorted/PCProof_Thesis
+Cleaned PCProof_Thesis
+Running PCProof_Thesis ...
+PCProof_Thesis: theory PCProof_Thesis.Regions
+PCProof_Thesis: theory PCProof_Thesis.Expr
+PCProof_Thesis: theory PCProof_Thesis.Settled
+PCProof_Thesis: theory PCProof_Thesis.Regions 100% (2.273s cumulated time)
+PCProof_Thesis: theory PCProof_Thesis.Settled 100% (9.640s cumulated time)
+Timing PCProof_Thesis (4 threads, 12.588s elapsed time, 33.188s cpu time, 4.375s GC time, factor 2.64)
+Finished PCProof_Thesis (0:00:15 elapsed time)
+
+Finished at Fri Nov 20 22:41:28 GMT+3 2026
+0:00:24 elapsed time
+

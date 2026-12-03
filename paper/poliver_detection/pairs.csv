@@ -1,0 +1,15 @@
+group,pair,documented_pair,permit_a_deny_b,permit_b_deny_a,earlier_artifact_pair
+Conflicts/Easy,P01-P02,SAT,SAT,SAT,SAT
+Conflicts/Easy,P01-P03,SAT,UNSAT,SAT,SAT
+Conflicts/Easy,P01-P04,SAT,SAT,SAT,SAT
+Conflicts/Easy,P02-P03,SAT,UNSAT,SAT,SAT
+Conflicts/Easy,P02-P04,UNSAT,SAT,SAT,SAT
+Conflicts/Easy,P03-P04,SAT,SAT,UNSAT,SAT
+Conflicts/Medium,P01-P02,SAT,SAT,SAT,SAT
+Conflicts/Medium,P01-P03,SAT,SAT,SAT,SAT
+Conflicts/Medium,P01-P04,SAT,UNSAT,SAT,SAT
+Conflicts/Medium,P02-P03,SAT,SAT,SAT,SAT
+Conflicts/Medium,P02-P04,UNSAT,UNSAT,SAT,SAT
+Conflicts/Medium,P03-P04,SAT,UNSAT,SAT,SAT
+Conflicts/Hard,P02-P04,SAT,SAT,UNSAT,SAT
+Combined (completeness - conflicts),P01-P02,SAT,SAT,UNSAT,SAT
