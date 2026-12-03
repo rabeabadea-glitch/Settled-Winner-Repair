@@ -1,0 +1,19 @@
+C2_F2_retranslated_F13_kept no_edit {'status': 'BASELINE_UNCHANGED', 'reason': None, 'committed': False, 'steps': 0, 'seconds': 0.0}
+C2_F2_retranslated_F13_kept configured_precedence {'status': 'APPLIED', 'reason': 'AUTHORIZED_ORDER_COMPILED', 'committed': True, 'steps': 0, 'seconds': 14.58}
+C2_F2_retranslated_F13_kept unchecked_subtraction {'status': 'OUTPUT', 'reason': 'NO_CROSS_SOURCE_OVERLAPS_LEFT', 'committed': False, 'steps': 14, 'seconds': 346.08}
+C2_F2_retranslated_F13_kept checked_listed {'status': 'REJECTED', 'reason': 'REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED', 'committed': False, 'steps': 11, 'seconds': 301.52}
+C2_F2_retranslated_F13_kept checked_settled {'status': 'REJECTED', 'reason': 'REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED', 'committed': False, 'steps': 11, 'seconds': 294.83}
+Traceback (most recent call last):
+  File "C:\Users\rabea\Desktop\master degree\paper to publish\Full thesis\3_Research_Code_and_Evidence\Extended_Corpus_2026-11-29\scripts\case_study_v2.py", line 230, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\rabea\Desktop\master degree\paper to publish\Full thesis\3_Research_Code_and_Evidence\Extended_Corpus_2026-11-29\scripts\case_study_v2.py", line 199, in main
+    rep, size = sliced_oracle(m, outputs)
+                ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\rabea\Desktop\master degree\paper to publish\Full thesis\3_Research_Code_and_Evidence\Extended_Corpus_2026-11-29\scripts\case_study_v2.py", line 153, in sliced_oracle
+    rep[k]['retired_rules'] = sorted(r['id'] for r in out['rules'] if r['id'] not in rep[k].pop('nonempty'))
+                              ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rabea\Desktop\master degree\paper to publish\Full thesis\3_Research_Code_and_Evidence\Extended_Corpus_2026-11-29\scripts\case_study_v2.py", line 153, in <genexpr>
+    rep[k]['retired_rules'] = sorted(r['id'] for r in out['rules'] if r['id'] not in rep[k].pop('nonempty'))
+                                                                                     ~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'nonempty'

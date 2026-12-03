@@ -1,0 +1,322 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PolicySet xmlns="urn:oasis:names:tc:xacml:3.0:core:schema:wd-17" PolicySetId="urn:domain:university-smart-building:policyset:combined:hard:03" Version="1.0" PolicyCombiningAlgId="urn:oasis:names:tc:xacml:1.0:policy-combining-algorithm:first-applicable">
+
+  <Description>Governs meeting room reservation approval across building events and occupancy states, delegating to event-specific and sensitivity-tier child policy sets</Description>
+
+  <Target>
+    <AnyOf>
+      <AllOf>
+        <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+          <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">meeting_room</AttributeValue>
+          <AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:type" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+        </Match>
+        <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+          <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">approve_reservation</AttributeValue>
+          <AttributeDesignator AttributeId="urn:oasis:names:tc:xacml:1.0:action:action-id" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:action" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+        </Match>
+        <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+          <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">open</AttributeValue>
+          <AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:state" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+        </Match>
+      </AllOf>
+    </AnyOf>
+  </Target>
+
+  <PolicySet PolicySetId="urn:domain:university-smart-building:policyset:combined:hard:03:normal" PolicyCombiningAlgId="urn:oasis:names:tc:xacml:1.0:policy-combining-algorithm:first-applicable" Version="1.0">
+
+    <Description>Handles reservation approval during normal operations (no special event), partitioned by sensitivity level</Description>
+
+    <Target>
+      <AnyOf>
+        <AllOf>
+          <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+            <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">none</AttributeValue>
+            <AttributeDesignator AttributeId="urn:domain:university-smart-building:environment:special-event" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:environment" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+          </Match>
+        </AllOf>
+      </AnyOf>
+    </Target>
+
+    <Policy PolicyId="urn:domain:university-smart-building:policy:combined:hard:03:normal-public-internal" RuleCombiningAlgId="urn:oasis:names:tc:xacml:1.0:rule-combining-algorithm:permit-overrides" Version="1.0">
+
+      <Description>During normal operations, permits administrators and employee staff to approve reservations on public or internal meeting rooms</Description>
+
+      <Target>
+        <AnyOf>
+          <AllOf>
+            <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+              <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">public</AttributeValue>
+              <AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:sensitivity-level" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+            </Match>
+          </AllOf>
+          <AllOf>
+            <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+              <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">internal</AttributeValue>
+              <AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:sensitivity-level" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+            </Match>
+          </AllOf>
+        </AnyOf>
+      </Target>
+
+      <Rule RuleId="normal-permit-admin" Effect="Permit">
+        <Target>
+          <AnyOf>
+            <AllOf>
+              <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+                <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">administrator</AttributeValue>
+                <AttributeDesignator AttributeId="urn:domain:university-smart-building:subject:subject-type" Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+              </Match>
+            </AllOf>
+          </AnyOf>
+        </Target>
+      </Rule>
+
+      <Rule RuleId="normal-permit-employee" Effect="Permit">
+        <Target>
+          <AnyOf>
+            <AllOf>
+              <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+                <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">employee_staff</AttributeValue>
+                <AttributeDesignator AttributeId="urn:domain:university-smart-building:subject:role" Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+              </Match>
+            </AllOf>
+          </AnyOf>
+        </Target>
+      </Rule>
+
+      <Rule RuleId="normal-deny-public-internal" Effect="Deny" />
+
+    </Policy>
+
+    <Policy PolicyId="urn:domain:university-smart-building:policy:combined:hard:03:normal-restricted" RuleCombiningAlgId="urn:oasis:names:tc:xacml:1.0:rule-combining-algorithm:permit-overrides" Version="1.0">
+
+      <Description>During normal operations, permits administrators and employee staff to approve reservations on restricted meeting rooms</Description>
+
+      <Target>
+        <AnyOf>
+          <AllOf>
+            <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+              <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">restricted</AttributeValue>
+              <AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:sensitivity-level" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+            </Match>
+          </AllOf>
+        </AnyOf>
+      </Target>
+
+      <Rule RuleId="normal-permit-admin-restricted" Effect="Permit">
+        <Target>
+          <AnyOf>
+            <AllOf>
+              <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+                <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">administrator</AttributeValue>
+                <AttributeDesignator AttributeId="urn:domain:university-smart-building:subject:subject-type" Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+              </Match>
+            </AllOf>
+          </AnyOf>
+        </Target>
+      </Rule>
+
+      <Rule RuleId="normal-permit-employee-restricted" Effect="Permit">
+        <Target>
+          <AnyOf>
+            <AllOf>
+              <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+                <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">employee_staff</AttributeValue>
+                <AttributeDesignator AttributeId="urn:domain:university-smart-building:subject:role" Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+              </Match>
+            </AllOf>
+          </AnyOf>
+        </Target>
+      </Rule>
+
+      <Rule RuleId="normal-deny-restricted" Effect="Deny" />
+
+    </Policy>
+
+  </PolicySet>
+
+  <PolicySet PolicySetId="urn:domain:university-smart-building:policyset:combined:hard:03:exam-session" PolicyCombiningAlgId="urn:oasis:names:tc:xacml:1.0:policy-combining-algorithm:first-applicable" Version="1.0">
+
+    <Description>Handles reservation approval during exam sessions, applying occupancy-based access controls via integer arithmetic</Description>
+
+    <Target>
+      <AnyOf>
+        <AllOf>
+          <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+            <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">exam_session</AttributeValue>
+            <AttributeDesignator AttributeId="urn:domain:university-smart-building:environment:special-event" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:environment" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+          </Match>
+        </AllOf>
+      </AnyOf>
+    </Target>
+
+    <Policy PolicyId="urn:domain:university-smart-building:policy:combined:hard:03:exam-admin" RuleCombiningAlgId="urn:oasis:names:tc:xacml:1.0:rule-combining-algorithm:permit-overrides" Version="1.0">
+
+      <Description>Administrators may always approve meeting room reservations during exam sessions</Description>
+
+      <Target>
+        <AnyOf>
+          <AllOf>
+            <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+              <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">administrator</AttributeValue>
+              <AttributeDesignator AttributeId="urn:domain:university-smart-building:subject:subject-type" Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+            </Match>
+          </AllOf>
+        </AnyOf>
+      </Target>
+
+      <Rule RuleId="exam-permit-admin" Effect="Permit" />
+
+    </Policy>
+
+    <Policy PolicyId="urn:domain:university-smart-building:policy:combined:hard:03:exam-occupancy" RuleCombiningAlgId="urn:oasis:names:tc:xacml:1.0:rule-combining-algorithm:deny-overrides" Version="1.0">
+
+      <Description>During exam sessions, controls employee and PhD student access based on occupancy thresholds and research lab affiliation</Description>
+
+      <Target />
+
+      <Rule RuleId="exam-permit-phd-restricted" Effect="Permit">
+
+        <Target>
+          <AnyOf>
+            <AllOf>
+              <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+                <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">phd_student</AttributeValue>
+                <AttributeDesignator AttributeId="urn:domain:university-smart-building:subject:role" Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+              </Match>
+              <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+                <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">restricted</AttributeValue>
+                <AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:sensitivity-level" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+              </Match>
+            </AllOf>
+          </AnyOf>
+        </Target>
+
+        <Condition>
+          <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:and">
+            <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:or">
+              <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+                <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">research_lab_ai</AttributeValue>
+                <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:subject:affiliation-group" Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+              </Apply></Apply>
+              <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+                <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">research_lab_iot</AttributeValue>
+                <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:subject:affiliation-group" Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+              </Apply></Apply>
+            </Apply>
+            <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+              <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">exam_week</AttributeValue>
+              <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:environment:time-calendar" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:environment" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+            </Apply></Apply>
+          </Apply>
+        </Condition>
+      </Rule>
+
+      <Rule RuleId="exam-deny-employee-overcrowded" Effect="Deny">
+
+        <Target>
+          <AnyOf>
+            <AllOf>
+              <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+                <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">employee_staff</AttributeValue>
+                <AttributeDesignator AttributeId="urn:domain:university-smart-building:subject:role" Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+              </Match>
+            </AllOf>
+          </AnyOf>
+        </Target>
+
+        <Condition>
+          <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-greater-than">
+            <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:occupancy" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#integer" MustBePresent="true" />
+            </Apply><Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-divide">
+              <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:capacity" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#integer" MustBePresent="true" />
+              </Apply><AttributeValue DataType="http://www.w3.org/2001/XMLSchema#integer">2</AttributeValue>
+            </Apply>
+          </Apply>
+        </Condition>
+      </Rule>
+
+      <Rule RuleId="exam-permit-employee-low-occupancy" Effect="Permit">
+
+        <Target>
+          <AnyOf>
+            <AllOf>
+              <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+                <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">employee_staff</AttributeValue>
+                <AttributeDesignator AttributeId="urn:domain:university-smart-building:subject:role" Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+              </Match>
+            </AllOf>
+          </AnyOf>
+        </Target>
+
+        <Condition>
+          <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-less-than-or-equal">
+            <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:occupancy" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#integer" MustBePresent="true" />
+            </Apply><Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-divide">
+              <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:integer-one-and-only"><AttributeDesignator AttributeId="urn:domain:university-smart-building:resource:capacity" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" DataType="http://www.w3.org/2001/XMLSchema#integer" MustBePresent="true" />
+              </Apply><AttributeValue DataType="http://www.w3.org/2001/XMLSchema#integer">2</AttributeValue>
+            </Apply>
+          </Apply>
+        </Condition>
+      </Rule>
+
+      <Rule RuleId="exam-deny-default" Effect="Deny" />
+
+    </Policy>
+
+  </PolicySet>
+ 
+  <PolicySet PolicySetId="urn:domain:university-smart-building:policyset:combined:hard:03:conference" PolicyCombiningAlgId="urn:oasis:names:tc:xacml:1.0:policy-combining-algorithm:first-applicable" Version="1.0">
+
+    <Description>Handles reservation approval during conference events, permitting event space managers and administrators</Description>
+
+    <Target>
+      <AnyOf>
+        <AllOf>
+          <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+            <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">conference</AttributeValue>
+            <AttributeDesignator AttributeId="urn:domain:university-smart-building:environment:special-event" Category="urn:oasis:names:tc:xacml:3.0:attribute-category:environment" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+          </Match>
+        </AllOf>
+      </AnyOf>
+    </Target>
+
+    <Policy PolicyId="urn:domain:university-smart-building:policy:combined:hard:03:conference-access" RuleCombiningAlgId="urn:oasis:names:tc:xacml:1.0:rule-combining-algorithm:permit-overrides" Version="1.0">
+
+      <Description>During conferences, permits event space managers and administrators to approve reservations; denies all others</Description>
+
+      <Target />
+
+      <Rule RuleId="conference-permit-event-manager" Effect="Permit">
+        <Target>
+          <AnyOf>
+            <AllOf>
+              <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+                <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">event_space_manager</AttributeValue>
+                <AttributeDesignator AttributeId="urn:domain:university-smart-building:subject:role" Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+              </Match>
+            </AllOf>
+          </AnyOf>
+        </Target>
+      </Rule>
+
+      <Rule RuleId="conference-permit-admin" Effect="Permit">
+        <Target>
+          <AnyOf>
+            <AllOf>
+              <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+                <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">administrator</AttributeValue>
+                <AttributeDesignator AttributeId="urn:domain:university-smart-building:subject:subject-type" Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+              </Match>
+            </AllOf>
+          </AnyOf>
+        </Target>
+      </Rule>
+
+      <Rule RuleId="conference-deny-default" Effect="Deny" />
+
+    </Policy>
+
+  </PolicySet>
+
+</PolicySet>

@@ -1,0 +1,63 @@
+{
+  "converted_policy_sha256": {
+    "Combined (completeness - conflicts)/policy_combined_easy_01.xml": "b2e201b83bd725ef5a5d22e021b8296f1fab1eccb399f596917f5657fcfdca6f",
+    "Combined (completeness - conflicts)/policy_combined_medium_02.xml": "cbd12b5c532acd521bb66b8fa5ce4d1de66d49e333d38651c14bb302c55be3b4",
+    "Conflicts/Easy/policy_conflict_easy_01.xml": "ac7df4b3bf8a8743e6b83e31fc77fce00bd6040caa876e3ece89f1550491f21e",
+    "Conflicts/Easy/policy_conflict_easy_02.xml": "ec32dc759b330d33f31ca1231b1140f9265bd68199d86b98130dfd660f20ec79",
+    "Conflicts/Easy/policy_conflict_easy_03.xml": "06a5f799ba37fad9b118e2be6c47a8cd6f84e8c546afe56ef34ceb9f8bee1268",
+    "Conflicts/Easy/policy_conflict_easy_04.xml": "4d5013940f7b9660215475a7ab4820361d46d36747f055f64b90534378023c62",
+    "Conflicts/Hard/policy_conflict_hard_02.xml": "23d4ff91faa8d0a438de8b2757d7071610e18c70695aaf6656d0ca8677c64066",
+    "Conflicts/Hard/policy_conflict_hard_04.xml": "4003698480edc4c92f981338ce8b41443b298ce98524764279d86640718c96a2",
+    "Conflicts/Medium/policy_conflict_medium_01.xml": "fb8d83deb9ccf5588a7c05a76101d25124dce97808b3756448224f8aa5957e3d",
+    "Conflicts/Medium/policy_conflict_medium_02.xml": "b515b56b339d73868596f4f985ac66d5f1eae02b7d45922411a1e8de537d3f7a",
+    "Conflicts/Medium/policy_conflict_medium_03.xml": "3991319e3af20514f4582857c9f3b22eada720ec08f9d64e3f2dfe33c07eb1e8",
+    "Conflicts/Medium/policy_conflict_medium_04.xml": "9d805b4b3a81d85515a9c6c6284ac6cbeace2ba0d4b39f3d66cead484df323d0"
+  },
+  "documented_negative_sat_witnesses": [
+    {
+      "group": "Conflicts/Easy",
+      "pair": "P02-P04",
+      "permit": "P02",
+      "deny": "P04",
+      "multi_valued_attributes": [
+        {
+          "attribute": "urn:domain:university-smart-building:environment:special-event",
+          "values": [
+            "conference",
+            "exam_session"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Conflicts/Easy",
+      "pair": "P02-P04",
+      "permit": "P04",
+      "deny": "P02",
+      "multi_valued_attributes": [
+        {
+          "attribute": "urn:domain:university-smart-building:environment:special-event",
+          "values": [
+            "conference",
+            "exam_session"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Conflicts/Medium",
+      "pair": "P02-P04",
+      "permit": "P04",
+      "deny": "P02",
+      "multi_valued_attributes": [
+        {
+          "attribute": "urn:domain:university-smart-building:resource:sensitivity-level",
+          "values": [
+            "internal",
+            "restricted"
+          ]
+        }
+      ]
+    }
+  ]
+}

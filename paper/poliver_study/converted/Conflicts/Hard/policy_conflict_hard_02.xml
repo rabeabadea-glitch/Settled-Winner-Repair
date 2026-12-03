@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PolicySet xmlns="urn:oasis:names:tc:xacml:3.0:core:schema:wd-17" PolicySetId="urn:domain:university-smart-building:policyset:conflict:hard:02" Version="1.0" PolicyCombiningAlgId="urn:oasis:names:tc:xacml:3.0:policy-combining-algorithm:deny-unless-permit">
+
+  <Description>Only security roles and trusted facility/maintenance managers may unlock smart locks in restricted areas; all other subjects are denied</Description>
+
+  <Target>
+    <AnyOf>
+      <AllOf>
+        <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+          <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">smart_lock</AttributeValue>
+          <AttributeDesignator Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" AttributeId="urn:domain:university-smart-building:resource:type" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+        </Match>
+      </AllOf>
+    </AnyOf>
+    <AnyOf>
+      <AllOf>
+        <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+          <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">unlock_door</AttributeValue>
+          <AttributeDesignator Category="urn:oasis:names:tc:xacml:3.0:attribute-category:action" AttributeId="urn:oasis:names:tc:xacml:1.0:action:action-id" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+        </Match>
+      </AllOf>
+    </AnyOf>
+    <AnyOf>
+      <AllOf>
+        <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+          <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">restricted_area</AttributeValue>
+          <AttributeDesignator Category="urn:oasis:names:tc:xacml:3.0:attribute-category:environment" AttributeId="urn:domain:university-smart-building:environment:physical-location" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+        </Match>
+      </AllOf>
+    </AnyOf>
+  </Target>
+
+  <PolicySet PolicySetId="urn:domain:university-smart-building:policyset:conflict:hard:02inner" Version="1.0" PolicyCombiningAlgId="urn:oasis:names:tc:xacml:3.0:policy-combining-algorithm:deny-unless-permit">
+
+    <Description>Permits security_guard or security_supervisor to unlock doors in restricted areas</Description>
+
+    <Target />
+
+    <Policy PolicyId="urn:domain:university-smart-building:policy:conflict:hard:02a1" Version="1.0" RuleCombiningAlgId="urn:oasis:names:tc:xacml:3.0:rule-combining-algorithm:deny-unless-permit">
+
+      <Description>Permits security_guard to unlock restricted-area doors</Description>
+
+      <Target />
+
+      <Rule RuleId="permit-security-guard" Effect="Permit">
+        <Target>
+          <AnyOf>
+            <AllOf>
+              <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+                <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">security_guard</AttributeValue>
+                <AttributeDesignator Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" AttributeId="urn:domain:university-smart-building:subject:role" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+              </Match>
+            </AllOf>
+          </AnyOf>
+        </Target>
+      </Rule>
+
+    </Policy>
+
+    <Policy PolicyId="urn:domain:university-smart-building:policy:conflict:hard:02a2" Version="1.0" RuleCombiningAlgId="urn:oasis:names:tc:xacml:3.0:rule-combining-algorithm:deny-unless-permit">
+
+      <Description>Permits security_supervisor to unlock restricted-area doors</Description>
+
+      <Target />
+
+      <Rule RuleId="permit-security-supervisor-restricted" Effect="Permit">
+        <Condition>
+          <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+            <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">security_supervisor</AttributeValue>
+            <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-one-and-only"><AttributeDesignator Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" AttributeId="urn:domain:university-smart-building:subject:role" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+          </Apply></Apply>
+        </Condition>
+      </Rule>
+
+    </Policy>
+
+  </PolicySet>
+
+  <Policy PolicyId="urn:domain:university-smart-building:policy:conflict:hard:02b" Version="1.0" RuleCombiningAlgId="urn:oasis:names:tc:xacml:1.0:rule-combining-algorithm:first-applicable">
+
+    <Description>Permits facility_manager or maintenance_worker with high device trust to unlock restricted-area doors; denies all remaining subjects</Description>
+
+    <Target />
+
+    <Rule RuleId="permit-facility-manager-trusted" Effect="Permit">
+      <Condition>
+        <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:and">
+          <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+            <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">facility_manager</AttributeValue>
+            <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-one-and-only"><AttributeDesignator Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" AttributeId="urn:domain:university-smart-building:subject:role" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+          </Apply></Apply>
+          <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+            <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">high_trust</AttributeValue>
+            <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-one-and-only"><AttributeDesignator Category="urn:oasis:names:tc:xacml:3.0:attribute-category:environment" AttributeId="urn:domain:university-smart-building:environment:device-trust-level" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+          </Apply></Apply>
+        </Apply>
+      </Condition>
+    </Rule>
+
+    <Rule RuleId="permit-maintenance-trusted" Effect="Permit">
+      <Condition>
+        <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:and">
+          <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+            <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">maintenance_worker</AttributeValue>
+            <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-one-and-only"><AttributeDesignator Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" AttributeId="urn:domain:university-smart-building:subject:role" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+          </Apply></Apply>
+          <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+            <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">high_trust</AttributeValue>
+            <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-one-and-only"><AttributeDesignator Category="urn:oasis:names:tc:xacml:3.0:attribute-category:environment" AttributeId="urn:domain:university-smart-building:environment:device-trust-level" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+          </Apply></Apply>
+        </Apply>
+      </Condition>
+    </Rule>
+
+    <Rule RuleId="deny-default-restricted" Effect="Deny" />
+
+  </Policy>
+
+</PolicySet>

@@ -1,0 +1,185 @@
+{
+ "v1_25_rules_case_study_names": {
+  "pairs": 131,
+  "SAT": 7,
+  "E": {
+   "kept_pairs": 21,
+   "conflicts_kept": 5,
+   "recall": 0.7143,
+   "precision_of_kept": 0.2381
+  },
+  "N": {
+   "kept_pairs": 43,
+   "conflicts_kept": 7,
+   "recall": 1.0,
+   "precision_of_kept": 0.1628
+  },
+  "G": {
+   "kept_pairs": 131,
+   "conflicts_kept": 7,
+   "recall": 1.0,
+   "precision_of_kept": 0.0534
+  },
+  "serial E_AND_N_AND_G": {
+   "kept_pairs": 20,
+   "conflicts_kept": 5,
+   "recall": 0.7143,
+   "precision_of_kept": 0.25
+  },
+  "union E_OR_N_OR_G": {
+   "kept_pairs": 131,
+   "conflicts_kept": 7,
+   "recall": 1.0,
+   "precision_of_kept": 0.0534
+  },
+  "base_rate_SAT": 0.0534,
+  "SAT_with_no_shared_attribute": 0,
+  "median_cosine_SAT": 0.7151,
+  "median_cosine_UNSAT": 0.4461,
+  "SAT_pairs_dropped_by_serial": [
+   [
+    "PCI-10-2-log-access",
+    "GDPR-5c-minimisation"
+   ],
+   [
+    "DORA-19-report-incident",
+    "GDPR-6-restrict-transfer-ungoverned"
+   ]
+  ]
+ },
+ "v1_25_rules_attributeid_names_control": {
+  "pairs": 131,
+  "SAT": 7,
+  "E": {
+   "kept_pairs": 28,
+   "conflicts_kept": 7,
+   "recall": 1.0,
+   "precision_of_kept": 0.25
+  },
+  "N": {
+   "kept_pairs": 43,
+   "conflicts_kept": 7,
+   "recall": 1.0,
+   "precision_of_kept": 0.1628
+  },
+  "G": {
+   "kept_pairs": 131,
+   "conflicts_kept": 7,
+   "recall": 1.0,
+   "precision_of_kept": 0.0534
+  },
+  "serial E_AND_N_AND_G": {
+   "kept_pairs": 23,
+   "conflicts_kept": 7,
+   "recall": 1.0,
+   "precision_of_kept": 0.3043
+  },
+  "union E_OR_N_OR_G": {
+   "kept_pairs": 131,
+   "conflicts_kept": 7,
+   "recall": 1.0,
+   "precision_of_kept": 0.0534
+  },
+  "base_rate_SAT": 0.0534,
+  "SAT_with_no_shared_attribute": 0,
+  "median_cosine_SAT": 0.7809,
+  "median_cosine_UNSAT": 0.53665,
+  "SAT_pairs_dropped_by_serial": []
+ },
+ "v2_54_rules_case_study_names": {
+  "pairs": 654,
+  "SAT": 15,
+  "E": {
+   "kept_pairs": 110,
+   "conflicts_kept": 11,
+   "recall": 0.7333,
+   "precision_of_kept": 0.1
+  },
+  "N": {
+   "kept_pairs": 229,
+   "conflicts_kept": 15,
+   "recall": 1.0,
+   "precision_of_kept": 0.0655
+  },
+  "G": {
+   "kept_pairs": 654,
+   "conflicts_kept": 15,
+   "recall": 1.0,
+   "precision_of_kept": 0.0229
+  },
+  "serial E_AND_N_AND_G": {
+   "kept_pairs": 104,
+   "conflicts_kept": 11,
+   "recall": 0.7333,
+   "precision_of_kept": 0.1058
+  },
+  "union E_OR_N_OR_G": {
+   "kept_pairs": 654,
+   "conflicts_kept": 15,
+   "recall": 1.0,
+   "precision_of_kept": 0.0229
+  },
+  "base_rate_SAT": 0.0229,
+  "SAT_with_no_shared_attribute": 0,
+  "median_cosine_SAT": 0.7395,
+  "median_cosine_UNSAT": 0.4611,
+  "SAT_pairs_dropped_by_serial": [
+   [
+    "PCI-10-2-log-access",
+    "GDPR-5c-minimisation"
+   ],
+   [
+    "ISO-8-15-log-admin-activity",
+    "GDPR-5c-minimisation"
+   ],
+   [
+    "DORA-19-report-incident",
+    "GDPR-6-restrict-transfer-ungoverned"
+   ],
+   [
+    "NIS2-23-notify-incident",
+    "GDPR-6-restrict-transfer-ungoverned"
+   ]
+  ]
+ },
+ "v2_54_rules_attributeid_names": {
+  "pairs": 654,
+  "SAT": 15,
+  "E": {
+   "kept_pairs": 168,
+   "conflicts_kept": 15,
+   "recall": 1.0,
+   "precision_of_kept": 0.0893
+  },
+  "N": {
+   "kept_pairs": 229,
+   "conflicts_kept": 15,
+   "recall": 1.0,
+   "precision_of_kept": 0.0655
+  },
+  "G": {
+   "kept_pairs": 654,
+   "conflicts_kept": 15,
+   "recall": 1.0,
+   "precision_of_kept": 0.0229
+  },
+  "serial E_AND_N_AND_G": {
+   "kept_pairs": 144,
+   "conflicts_kept": 15,
+   "recall": 1.0,
+   "precision_of_kept": 0.1042
+  },
+  "union E_OR_N_OR_G": {
+   "kept_pairs": 654,
+   "conflicts_kept": 15,
+   "recall": 1.0,
+   "precision_of_kept": 0.0229
+  },
+  "base_rate_SAT": 0.0229,
+  "SAT_with_no_shared_attribute": 0,
+  "median_cosine_SAT": 0.7822,
+  "median_cosine_UNSAT": 0.5405,
+  "SAT_pairs_dropped_by_serial": []
+ },
+ "code": "archived executed_source/screening.py via screen_check.py; thresholds 0.65 / 0.25"
+}

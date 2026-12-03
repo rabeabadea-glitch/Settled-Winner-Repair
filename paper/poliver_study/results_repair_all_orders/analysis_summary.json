@@ -1,0 +1,15 @@
+{
+ "orders": 52,
+ "settled_reasons": {
+  "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED": 30,
+  "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED": 18,
+  "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED": 2,
+  "BOTH_RESTRICTION_AND_ACCESS_CONTRACTS_REQUIRED": 2
+ },
+ "precedence_committed": 52,
+ "precedence_orders_retiring_rules": 50,
+ "precedence_retired_rules_total": 226,
+ "precedence_orders_failing_a_documented_request": 44,
+ "precedence_orders_with_conflicts_left": 0,
+ "documented_requests_where_an_unnamed_policy_also_applies": 12
+}

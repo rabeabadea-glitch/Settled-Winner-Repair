@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PolicySet xmlns="urn:oasis:names:tc:xacml:3.0:core:schema:wd-17" PolicySetId="urn:domain:university-smart-building:policyset:conflict:hard:03" Version="1.0" PolicyCombiningAlgId="urn:oasis:names:tc:xacml:3.0:policy-combining-algorithm:permit-unless-deny">
+
+  <Description>Permits system_administrator, ict_network_staff, and building_administrator to unlock server-room smart locks during business hours (08:00–20:00)</Description>
+
+  <Target>
+    <AnyOf>
+      <AllOf>
+        <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+          <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">smart_lock</AttributeValue>
+          <AttributeDesignator Category="urn:oasis:names:tc:xacml:3.0:attribute-category:resource" AttributeId="urn:domain:university-smart-building:resource:type" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+        </Match>
+      </AllOf>
+    </AnyOf>
+    <AnyOf>
+      <AllOf>
+        <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+          <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">unlock_door</AttributeValue>
+          <AttributeDesignator Category="urn:oasis:names:tc:xacml:3.0:attribute-category:action" AttributeId="urn:oasis:names:tc:xacml:1.0:action:action-id" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+        </Match>
+      </AllOf>
+    </AnyOf>
+    <AnyOf>
+      <AllOf>
+        <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+          <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">server_room_area</AttributeValue>
+          <AttributeDesignator Category="urn:oasis:names:tc:xacml:3.0:attribute-category:environment" AttributeId="urn:domain:university-smart-building:environment:physical-location" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+        </Match>
+      </AllOf>
+    </AnyOf>
+  </Target>
+
+  <Policy PolicyId="urn:domain:university-smart-building:policy:conflict:hard:03a" Version="1.0" RuleCombiningAlgId="urn:oasis:names:tc:xacml:3.0:rule-combining-algorithm:deny-overrides">
+
+    <Description>Denies server-room access outside business hours (08:00–20:00); permits during business hours</Description>
+
+    <Target />
+
+    <Rule RuleId="deny-outside-business-hours" Effect="Deny">
+      <Condition>
+        <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:not">
+          <Apply FunctionId="urn:oasis:names:tc:xacml:2.0:function:time-in-range">
+            <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:time-one-and-only"><AttributeDesignator Category="urn:oasis:names:tc:xacml:3.0:attribute-category:environment" AttributeId="urn:oasis:names:tc:xacml:1.0:environment:current-time" DataType="http://www.w3.org/2001/XMLSchema#time" MustBePresent="true" />
+            </Apply><AttributeValue DataType="http://www.w3.org/2001/XMLSchema#time">08:00:00</AttributeValue>
+            <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#time">20:00:00</AttributeValue>
+          </Apply>
+        </Apply>
+      </Condition>
+    </Rule>
+
+    <Rule RuleId="permit-business-hours" Effect="Permit" />
+
+  </Policy>
+
+  <PolicySet PolicySetId="urn:domain:university-smart-building:policyset:conflict:hard:03inner" Version="1.0" PolicyCombiningAlgId="urn:oasis:names:tc:xacml:3.0:policy-combining-algorithm:deny-unless-permit">
+
+    <Description>Permits system_administrator, ict_network_staff, and building_administrator to unlock server-room doors; denies all other roles</Description>
+
+    <Target />
+
+    <Policy PolicyId="urn:domain:university-smart-building:policy:conflict:hard:03b" Version="1.0" RuleCombiningAlgId="urn:oasis:names:tc:xacml:3.0:rule-combining-algorithm:deny-unless-permit">
+
+      <Description>Permits system_administrator to unlock server-room doors</Description>
+
+      <Target />
+
+      <Rule RuleId="permit-sysadmin" Effect="Permit">
+        <Target>
+          <AnyOf>
+            <AllOf>
+              <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+                <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">system_administrator</AttributeValue>
+                <AttributeDesignator Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" AttributeId="urn:domain:university-smart-building:subject:role" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+              </Match>
+            </AllOf>
+          </AnyOf>
+        </Target>
+      </Rule>
+
+    </Policy>
+
+    <Policy PolicyId="urn:domain:university-smart-building:policy:conflict:hard:03c" Version="1.0" RuleCombiningAlgId="urn:oasis:names:tc:xacml:3.0:rule-combining-algorithm:deny-unless-permit">
+
+      <Description>Permits ict_network_staff to unlock server-room doors</Description>
+      
+      <Target />
+
+      <Rule RuleId="permit-ict-staff" Effect="Permit">
+        <Condition>
+          <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+            <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">ict_network_staff</AttributeValue>
+            <Apply FunctionId="urn:oasis:names:tc:xacml:1.0:function:string-one-and-only"><AttributeDesignator Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" AttributeId="urn:domain:university-smart-building:subject:role" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+          </Apply></Apply>
+        </Condition>
+      </Rule>
+
+    </Policy>
+
+    <Policy PolicyId="urn:domain:university-smart-building:policy:conflict:hard:03d" Version="1.0" RuleCombiningAlgId="urn:oasis:names:tc:xacml:3.0:rule-combining-algorithm:deny-unless-permit">
+
+      <Description>Permits building_administrator to unlock server-room doors</Description>
+
+      <Target />
+
+      <Rule RuleId="permit-building-admin" Effect="Permit">
+        <Target>
+          <AnyOf>
+            <AllOf>
+              <Match MatchId="urn:oasis:names:tc:xacml:1.0:function:string-equal">
+                <AttributeValue DataType="http://www.w3.org/2001/XMLSchema#string">building_administrator</AttributeValue>
+                <AttributeDesignator Category="urn:oasis:names:tc:xacml:1.0:subject-category:access-subject" AttributeId="urn:domain:university-smart-building:subject:role" DataType="http://www.w3.org/2001/XMLSchema#string" MustBePresent="true" />
+              </Match>
+            </AllOf>
+          </AnyOf>
+        </Target>
+      </Rule>
+
+    </Policy>
+
+  </PolicySet>
+
+</PolicySet>

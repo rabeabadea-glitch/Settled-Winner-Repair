@@ -1,0 +1,104 @@
+{"repeat": 1, "scenario": "A2_all_54_rules", "import_s": 0.07, "pairs": 654, "sat": 15, "detect_s": 8.83, "settled_status": "REJECTED", "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED", "settled_steps": 11, "settled_s": 95.35, "precedence_status": "APPLIED", "precedence_s": 9.38}
+{"repeat": 1, "scenario": "B2_F2_retranslated_F13_retired", "import_s": 0.07, "pairs": 584, "sat": 13, "detect_s": 6.95, "settled_status": "ACCEPTED", "settled_reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "settled_steps": 13, "settled_s": 101.2, "precedence_status": "APPLIED", "precedence_s": 7.51}
+{"repeat": 1, "scenario": "C2_F2_retranslated_F13_kept", "import_s": 0.07, "pairs": 603, "sat": 14, "detect_s": 6.82, "settled_status": "REJECTED", "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED", "settled_steps": 11, "settled_s": 83.18, "precedence_status": "APPLIED", "precedence_s": 9.79}
+{"repeat": 2, "scenario": "A2_all_54_rules", "import_s": 0.07, "pairs": 654, "sat": 15, "detect_s": 8.47, "settled_status": "REJECTED", "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED", "settled_steps": 11, "settled_s": 101.7, "precedence_status": "APPLIED", "precedence_s": 11.05}
+{"repeat": 2, "scenario": "B2_F2_retranslated_F13_retired", "import_s": 0.07, "pairs": 584, "sat": 13, "detect_s": 8.47, "settled_status": "ACCEPTED", "settled_reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED", "settled_steps": 13, "settled_s": 117.3, "precedence_status": "APPLIED", "precedence_s": 10.25}
+{"repeat": 2, "scenario": "C2_F2_retranslated_F13_kept", "import_s": 0.07, "pairs": 603, "sat": 14, "detect_s": 9.9, "settled_status": "REJECTED", "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED", "settled_steps": 11, "settled_s": 95.26, "precedence_status": "APPLIED", "precedence_s": 8.1}
+{
+ "repeats": 2,
+ "machine": {
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 158 Stepping 9, GenuineIntel",
+  "python": "3.14.0"
+ },
+ "peak_working_set_mb_whole_process": 60.9,
+ "scenarios": {
+  "A2_all_54_rules": {
+   "import_s": {
+    "median": 0.07,
+    "min": 0.07,
+    "max": 0.07
+   },
+   "detect_s": {
+    "median": 8.65,
+    "min": 8.47,
+    "max": 8.83
+   },
+   "settled_s": {
+    "median": 98.53,
+    "min": 95.35,
+    "max": 101.7
+   },
+   "precedence_s": {
+    "median": 10.22,
+    "min": 9.38,
+    "max": 11.05
+   },
+   "pairs": 654,
+   "sat": 15,
+   "settled_status": "REJECTED",
+   "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "settled_steps": 11,
+   "precedence_status": "APPLIED",
+   "identical_every_repeat": true
+  },
+  "B2_F2_retranslated_F13_retired": {
+   "import_s": {
+    "median": 0.07,
+    "min": 0.07,
+    "max": 0.07
+   },
+   "detect_s": {
+    "median": 7.71,
+    "min": 6.95,
+    "max": 8.47
+   },
+   "settled_s": {
+    "median": 109.25,
+    "min": 101.2,
+    "max": 117.3
+   },
+   "precedence_s": {
+    "median": 8.88,
+    "min": 7.51,
+    "max": 10.25
+   },
+   "pairs": 584,
+   "sat": 13,
+   "settled_status": "ACCEPTED",
+   "settled_reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+   "settled_steps": 13,
+   "precedence_status": "APPLIED",
+   "identical_every_repeat": true
+  },
+  "C2_F2_retranslated_F13_kept": {
+   "import_s": {
+    "median": 0.07,
+    "min": 0.07,
+    "max": 0.07
+   },
+   "detect_s": {
+    "median": 8.36,
+    "min": 6.82,
+    "max": 9.9
+   },
+   "settled_s": {
+    "median": 89.22,
+    "min": 83.18,
+    "max": 95.26
+   },
+   "precedence_s": {
+    "median": 8.94,
+    "min": 8.1,
+    "max": 9.79
+   },
+   "pairs": 603,
+   "sat": 14,
+   "settled_status": "REJECTED",
+   "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+   "settled_steps": 11,
+   "precedence_status": "APPLIED",
+   "identical_every_repeat": true
+  }
+ }
+}

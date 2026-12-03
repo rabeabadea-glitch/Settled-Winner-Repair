@@ -1,0 +1,1431 @@
+[
+ {
+  "group": "Conflicts/Easy",
+  "order": "P01>P02>P03>P04",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-4"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P01>P02>P04>P03",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-4",
+   "doc-request-7"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P01>P03>P02>P04",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-5"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P01>P03>P04>P02",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-5"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P01>P04>P02>P03",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-4",
+   "doc-request-7"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P01>P04>P03>P02",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-5",
+   "doc-request-7"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P02>P01>P03>P04",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 6,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P03::Permit"
+  },
+  "precedence_retired_rules": [
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P02>P01>P04>P03",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 6,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P03::Permit"
+  },
+  "precedence_retired_rules": [
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-3",
+   "doc-request-7"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P02>P03>P01>P04",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 5,
+  "settled_last_choice": {
+   "winner": "P03::Deny",
+   "loser": "P01::Permit"
+  },
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P02>P03>P04>P01",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 5,
+  "settled_last_choice": {
+   "winner": "P03::Deny",
+   "loser": "P01::Permit"
+  },
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-6"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P02>P04>P01>P03",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 10,
+  "settled_last_choice": {
+   "winner": "P04::Permit",
+   "loser": "P03::Deny"
+  },
+  "settled_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_retired_rules": [
+   "P03::Deny",
+   "P03::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P02>P04>P03>P01",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 10,
+  "settled_last_choice": {
+   "winner": "P03::Deny",
+   "loser": "P01::Permit"
+  },
+  "settled_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P03>P01>P02>P04",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P03::Deny",
+   "loser": "P01::Permit"
+  },
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-2"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P03>P01>P04>P02",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P03::Deny",
+   "loser": "P01::Permit"
+  },
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-2"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P03>P02>P01>P04",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P03::Deny",
+   "loser": "P01::Permit"
+  },
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-1"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P03>P02>P04>P01",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P03::Deny",
+   "loser": "P01::Permit"
+  },
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-1",
+   "doc-request-6"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P03>P04>P01>P02",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P03::Deny",
+   "loser": "P01::Permit"
+  },
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-2",
+   "doc-request-6"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P03>P04>P02>P01",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P03::Deny",
+   "loser": "P01::Permit"
+  },
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-1",
+   "doc-request-6"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P04>P01>P02>P03",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 7,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-4"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P04>P01>P03>P02",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 6,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-5"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P04>P02>P01>P03",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 10,
+  "settled_last_choice": {
+   "winner": "P04::Permit",
+   "loser": "P03::Deny"
+  },
+  "settled_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_retired_rules": [
+   "P03::Deny",
+   "P03::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P04>P02>P03>P01",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 10,
+  "settled_last_choice": {
+   "winner": "P03::Deny",
+   "loser": "P01::Permit"
+  },
+  "settled_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P04>P03>P01>P02",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 6,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-2",
+   "doc-request-3"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "order": "P04>P03>P02>P01",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 9,
+  "settled_last_choice": {
+   "winner": "P03::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-1",
+   "doc-request-3"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Easy",
+  "documented_requests": [
+   {
+    "id": "doc-request-1",
+    "named_decisions": {
+     "P01": "Deny",
+     "P02": "Permit"
+    },
+    "applying_rules": [
+     "P01::Deny",
+     "P02::Permit",
+     "P03::Deny"
+    ],
+    "unnamed_policies_applying": [
+     "P03"
+    ]
+   },
+   {
+    "id": "doc-request-2",
+    "named_decisions": {
+     "P01": "Permit",
+     "P02": "Deny"
+    },
+    "applying_rules": [
+     "P01::Permit",
+     "P02::Deny",
+     "P03::Deny"
+    ],
+    "unnamed_policies_applying": [
+     "P03"
+    ]
+   },
+   {
+    "id": "doc-request-3",
+    "named_decisions": {
+     "P01": "Permit",
+     "P03": "Deny"
+    },
+    "applying_rules": [
+     "P01::Permit",
+     "P02::Deny",
+     "P03::Deny",
+     "P04::Permit"
+    ],
+    "unnamed_policies_applying": [
+     "P02",
+     "P04"
+    ]
+   },
+   {
+    "id": "doc-request-4",
+    "named_decisions": {
+     "P02": "Permit",
+     "P03": "Deny"
+    },
+    "applying_rules": [
+     "P01::Deny",
+     "P02::Permit",
+     "P03::Deny"
+    ],
+    "unnamed_policies_applying": [
+     "P01"
+    ]
+   },
+   {
+    "id": "doc-request-5",
+    "named_decisions": {
+     "P02": "Deny",
+     "P03": "Permit"
+    },
+    "applying_rules": [
+     "P01::Deny",
+     "P02::Deny",
+     "P03::Permit"
+    ],
+    "unnamed_policies_applying": [
+     "P01"
+    ]
+   },
+   {
+    "id": "doc-request-6",
+    "named_decisions": {
+     "P01": "Deny",
+     "P04": "Permit"
+    },
+    "applying_rules": [
+     "P01::Deny",
+     "P03::Deny",
+     "P04::Permit"
+    ],
+    "unnamed_policies_applying": [
+     "P03"
+    ]
+   },
+   {
+    "id": "doc-request-7",
+    "named_decisions": {
+     "P03": "Deny",
+     "P04": "Permit"
+    },
+    "applying_rules": [
+     "P01::Deny",
+     "P03::Deny",
+     "P04::Permit"
+    ],
+    "unnamed_policies_applying": [
+     "P01"
+    ]
+   }
+  ]
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P01>P02>P03>P04",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P01>P02>P04>P03",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P01>P03>P02>P04",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-5"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P01>P03>P04>P02",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-5"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P01>P04>P02>P03",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P01>P04>P03>P02",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 1,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-5"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P02>P01>P03>P04",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 7,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P04::Permit"
+  },
+  "precedence_retired_rules": [
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-4"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P02>P01>P04>P03",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 7,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P04::Permit"
+  },
+  "precedence_retired_rules": [
+   "P03::Deny",
+   "P03::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-4"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P02>P03>P01>P04",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 8,
+  "settled_last_choice": {
+   "winner": "P03::Permit",
+   "loser": "P04::Deny"
+  },
+  "settled_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P02>P03>P04>P01",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 7,
+  "settled_last_choice": {
+   "winner": "P03::Permit",
+   "loser": "P04::Deny"
+  },
+  "settled_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P02>P04>P01>P03",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 9,
+  "settled_last_choice": {
+   "winner": "P04::Permit",
+   "loser": "P03::Deny"
+  },
+  "settled_failing_requirements": [
+   "doc-request-3",
+   "doc-request-4"
+  ],
+  "precedence_retired_rules": [
+   "P03::Deny",
+   "P03::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-3",
+   "doc-request-4"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P02>P04>P03>P01",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 9,
+  "settled_last_choice": {
+   "winner": "P03::Deny",
+   "loser": "P01::Permit"
+  },
+  "settled_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P03>P01>P02>P04",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 7,
+  "settled_last_choice": {
+   "winner": "P03::Permit",
+   "loser": "P04::Deny"
+  },
+  "settled_failing_requirements": [
+   "doc-request-1",
+   "doc-request-2"
+  ],
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-1",
+   "doc-request-2"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P03>P01>P04>P02",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 7,
+  "settled_last_choice": {
+   "winner": "P03::Permit",
+   "loser": "P04::Deny"
+  },
+  "settled_failing_requirements": [
+   "doc-request-1",
+   "doc-request-2"
+  ],
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-1",
+   "doc-request-2"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P03>P02>P01>P04",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 7,
+  "settled_last_choice": {
+   "winner": "P03::Permit",
+   "loser": "P04::Deny"
+  },
+  "settled_failing_requirements": [
+   "doc-request-1"
+  ],
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-1"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P03>P02>P04>P01",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 6,
+  "settled_last_choice": {
+   "winner": "P03::Permit",
+   "loser": "P04::Deny"
+  },
+  "settled_failing_requirements": [
+   "doc-request-1"
+  ],
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-1"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P03>P04>P01>P02",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 5,
+  "settled_last_choice": {
+   "winner": "P03::Permit",
+   "loser": "P04::Deny"
+  },
+  "settled_failing_requirements": [
+   "doc-request-1",
+   "doc-request-2"
+  ],
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-1",
+   "doc-request-2"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P03>P04>P02>P01",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 6,
+  "settled_last_choice": {
+   "winner": "P03::Permit",
+   "loser": "P04::Deny"
+  },
+  "settled_failing_requirements": [
+   "doc-request-1"
+  ],
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit",
+   "P04::Deny",
+   "P04::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-1"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P04>P01>P02>P03",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 7,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P04>P01>P03>P02",
+  "settled_status": "REJECTED",
+  "settled_reason": "REPAIR_REMOVES_ALL_LOSER_BEHAVIOR_OR_UNRESOLVED",
+  "settled_steps_tried": 6,
+  "settled_last_choice": {
+   "winner": "P01::Deny",
+   "loser": "P02::Permit"
+  },
+  "precedence_retired_rules": [
+   "P02::Deny",
+   "P02::Permit",
+   "P03::Deny",
+   "P03::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-3",
+   "doc-request-5"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P04>P02>P01>P03",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 9,
+  "settled_last_choice": {
+   "winner": "P04::Permit",
+   "loser": "P03::Deny"
+  },
+  "settled_failing_requirements": [
+   "doc-request-3",
+   "doc-request-4"
+  ],
+  "precedence_retired_rules": [
+   "P03::Deny",
+   "P03::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-3",
+   "doc-request-4"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P04>P02>P03>P01",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 9,
+  "settled_last_choice": {
+   "winner": "P03::Deny",
+   "loser": "P01::Permit"
+  },
+  "settled_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-3"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P04>P03>P01>P02",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 7,
+  "settled_last_choice": {
+   "winner": "P03::Deny",
+   "loser": "P01::Permit"
+  },
+  "settled_failing_requirements": [
+   "doc-request-1",
+   "doc-request-2"
+  ],
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-1",
+   "doc-request-2"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "order": "P04>P03>P02>P01",
+  "settled_status": "REJECTED",
+  "settled_reason": "FINAL_CONTRACT_VIOLATION_OR_UNRESOLVED",
+  "settled_steps_tried": 9,
+  "settled_last_choice": {
+   "winner": "P03::Deny",
+   "loser": "P01::Permit"
+  },
+  "settled_failing_requirements": [
+   "doc-request-1"
+  ],
+  "precedence_retired_rules": [
+   "P01::Deny",
+   "P01::Permit",
+   "P02::Deny",
+   "P02::Permit"
+  ],
+  "precedence_failing_requirements": [
+   "doc-request-1"
+  ],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Medium",
+  "documented_requests": [
+   {
+    "id": "doc-request-1",
+    "named_decisions": {
+     "P01": "Permit",
+     "P02": "Deny"
+    },
+    "applying_rules": [
+     "P01::Permit",
+     "P02::Deny",
+     "P03::Deny",
+     "P03::Permit"
+    ],
+    "unnamed_policies_applying": [
+     "P03"
+    ]
+   },
+   {
+    "id": "doc-request-2",
+    "named_decisions": {
+     "P01": "Deny",
+     "P02": "Permit"
+    },
+    "applying_rules": [
+     "P01::Deny",
+     "P02::Permit",
+     "P03::Permit"
+    ],
+    "unnamed_policies_applying": [
+     "P03"
+    ]
+   },
+   {
+    "id": "doc-request-3",
+    "named_decisions": {
+     "P01": "Deny",
+     "P03": "Permit"
+    },
+    "applying_rules": [
+     "P01::Deny",
+     "P02::Deny",
+     "P03::Permit",
+     "P04::Permit"
+    ],
+    "unnamed_policies_applying": [
+     "P02",
+     "P04"
+    ]
+   },
+   {
+    "id": "doc-request-4",
+    "named_decisions": {
+     "P01": "Permit",
+     "P03": "Deny"
+    },
+    "applying_rules": [
+     "P01::Permit",
+     "P02::Deny",
+     "P03::Deny"
+    ],
+    "unnamed_policies_applying": [
+     "P02"
+    ]
+   },
+   {
+    "id": "doc-request-5",
+    "named_decisions": {
+     "P02": "Deny",
+     "P03": "Permit"
+    },
+    "applying_rules": [
+     "P01::Deny",
+     "P02::Deny",
+     "P03::Permit"
+    ],
+    "unnamed_policies_applying": [
+     "P01"
+    ]
+   },
+   {
+    "id": "doc-request-6",
+    "named_decisions": {
+     "P01": "Deny",
+     "P04": "Permit",
+     "P03": "Deny"
+    },
+    "applying_rules": [
+     "P01::Deny",
+     "P03::Deny",
+     "P04::Permit"
+    ],
+    "unnamed_policies_applying": []
+   },
+   {
+    "id": "doc-request-7",
+    "named_decisions": {
+     "P01": "Permit",
+     "P04": "Deny",
+     "P03": "Permit"
+    },
+    "applying_rules": [
+     "P01::Permit",
+     "P03::Permit",
+     "P04::Deny"
+    ],
+    "unnamed_policies_applying": []
+   }
+  ]
+ },
+ {
+  "group": "Conflicts/Hard",
+  "order": "P02>P04",
+  "settled_status": "ACCEPTED",
+  "settled_reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+  "settled_steps_tried": 2,
+  "settled_last_choice": {
+   "winner": "P02::Permit",
+   "loser": "P04::Deny"
+  },
+  "precedence_retired_rules": [],
+  "precedence_failing_requirements": [],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Hard",
+  "order": "P04>P02",
+  "settled_status": "ACCEPTED",
+  "settled_reason": "BOUNDED_TRANSACTION_AND_EXHAUSTIVE_CHECK_PASSED",
+  "settled_steps_tried": 2,
+  "settled_last_choice": {
+   "winner": "P04::Permit",
+   "loser": "P02::Deny"
+  },
+  "precedence_retired_rules": [],
+  "precedence_failing_requirements": [],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Conflicts/Hard",
+  "documented_requests": [
+   {
+    "id": "doc-request-1",
+    "named_decisions": {
+     "P02": "Permit",
+     "P04": "Deny"
+    },
+    "applying_rules": [
+     "P02::Permit",
+     "P04::Deny"
+    ],
+    "unnamed_policies_applying": []
+   },
+   {
+    "id": "doc-request-2",
+    "named_decisions": {
+     "P02": "Deny",
+     "P04": "Permit"
+    },
+    "applying_rules": [
+     "P02::Deny",
+     "P04::Permit"
+    ],
+    "unnamed_policies_applying": []
+   }
+  ]
+ },
+ {
+  "group": "Combined (completeness - conflicts)",
+  "order": "P01>P02",
+  "settled_status": "REJECTED",
+  "settled_reason": "BOTH_RESTRICTION_AND_ACCESS_CONTRACTS_REQUIRED",
+  "settled_steps_tried": 0,
+  "precedence_retired_rules": [
+   "P01::Deny"
+  ],
+  "precedence_failing_requirements": [],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Combined (completeness - conflicts)",
+  "order": "P02>P01",
+  "settled_status": "REJECTED",
+  "settled_reason": "BOTH_RESTRICTION_AND_ACCESS_CONTRACTS_REQUIRED",
+  "settled_steps_tried": 0,
+  "precedence_retired_rules": [
+   "P01::Deny"
+  ],
+  "precedence_failing_requirements": [],
+  "precedence_conflicts_left": 0
+ },
+ {
+  "group": "Combined (completeness - conflicts)",
+  "documented_requests": [
+   {
+    "id": "doc-request-1",
+    "named_decisions": {
+     "P01": "Permit",
+     "P02": "Deny"
+    },
+    "applying_rules": [
+     "P01::Permit",
+     "P02::Deny"
+    ],
+    "unnamed_policies_applying": []
+   }
+  ]
+ }
+]
